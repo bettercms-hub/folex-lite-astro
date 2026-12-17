@@ -1,0 +1,1201 @@
+{
+  "id": "82ceffaf-d2b1-4da2-96e6-b141b3310bb6",
+  "model": "privacy-policy",
+  "slug": "privacy-policy",
+  "locale": null,
+  "data": {
+    "nav-a-home": "Home",
+    "nav-span-en": "en",
+    "nav-a-french": "french",
+    "nav-icon-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJ3LTQiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxwYXRoIGQ9Ik0xLjI4OTA2IDMuNzU4MjdIMTAuNzcyM002LjAzMDY3IDIuMTc3NzNWMy43NTgyN004LjY2NDkgMTQuODIyTDExLjgyNiA3LjQ0NjE5TDE0Ljk4NyAxNC44MjJNOS42MzYyNyAxMi43MTQ2SDE0LjAxNTdNOC45NzExMyAzLjc1ODI3QzguOTcxMTMgMy43NTgyNyA4LjE3MDk4IDYuODUzNDkgNi4yNjExNyA5LjE5MTM2QzQuMzUxMzUgMTEuNTI5MiAyLjM0Mjc1IDEyLjcxNDYgMi4zNDI3NSAxMi43MTQ2IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuMDUzNjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPgogIDxwYXRoIGQ9Ik04LjEzNjY0IDExLjEzMzdDOC4xMzY2NCAxMS4xMzM3IDYuOTg0MTYgMTAuMjQ0NiA1Ljc2NTgzIDguNjY0MUM0LjU0NzUgNy4wODM1NiAzLjkyMTg4IDUuODY1MjMgMy45MjE4OCA1Ljg2NTIzIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuMDUzNjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "nav-span-blog": "Blog",
+    "nav-a-about-us": "About Us",
+    "nav-group-grid": {
+      "repeatable": [
+        {
+          "_id": "OzJ2cRJRDw",
+          "a-grid": "Grid",
+          "a-grid-href": "https://folex-astro.pages.dev/services/"
+        },
+        {
+          "_id": "sIur8tzTC7",
+          "a-grid": "Two Column",
+          "a-grid-href": "https://folex-astro.pages.dev/services/two-column/"
+        },
+        {
+          "_id": "2HmVQkpqII",
+          "a-grid": "Accordion",
+          "a-grid-href": "https://folex-astro.pages.dev/services/accordion/"
+        },
+        {
+          "_id": "5ZGcP3zhSz",
+          "a-grid": "Single",
+          "a-grid-href": "https://folex-astro.pages.dev/services/branding-design/"
+        }
+      ]
+    },
+    "nav-icon-icon-2": {
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBjbGFzcz0idGV4dC1kYXJrIiB3aWR0aD0iMjRweCIgaGVpZ2h0PSIyNHB4IiB2aWV3Qm94PSIwIDAgMjQgMjQiIHZlcnNpb249IjEuMSIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgZmlsbD0iY3VycmVudENvbG9yIj48ZyBpZD0iU1ZHUmVwb19iZ0NhcnJpZXIiIHN0cm9rZS13aWR0aD0iMCI+PC9nPjxnIGlkPSJTVkdSZXBvX3RyYWNlckNhcnJpZXIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9nPjxnIGlkPSJTVkdSZXBvX2ljb25DYXJyaWVyIj48c3R5bGUgdHlwZT0idGV4dC9jc3MiPgogICAgICAgICAgICAuc3QwIHsKICAgICAgICAgICAgICBvcGFjaXR5OiAwLjI7CiAgICAgICAgICAgICAgZmlsbDogbm9uZTsKICAgICAgICAgICAgICBzdHJva2Utd2lkdGg6IDVlLTI7CiAgICAgICAgICAgICAgc3Ryb2tlLW1pdGVybGltaXQ6IDEwOwogICAgICAgICAgICB9CiAgICAgICAgICA8L3N0eWxlPjxnIGlkPSJncmlkX3N5c3RlbSI+PC9nPjxnIGlkPSJfaWNvbnMiPjxwYXRoIGQ9Ik01LjMsMTguN0M1LjUsMTguOSw1LjcsMTksNiwxOXMwLjUtMC4xLDAuNy0wLjNsNS4zLTUuM2w1LjMsNS4zYzAuMiwwLjIsMC41LDAuMywwLjcsMC4zczAuNS0wLjEsMC43LTAuMyBjMC40LTAuNCwwLjQtMSwwLTEuNEwxMy40LDEybDUuMy01LjNjMC40LTAuNCwwLjQtMSwwLTEuNHMtMS0wLjQtMS40LDBMMTIsMTAuNkw2LjcsNS4zYy0wLjQtMC40LTEtMC40LTEuNCwwcy0wLjQsMSwwLDEuNCBsNS4zLDUuM2wtNS4zLDUuM0M0LjksMTcuNyw0LjksMTguMyw1LjMsMTguN3oiPjwvcGF0aD48L2c+PC9nPjwvc3ZnPg==",
+      "altText": ""
+    },
+    "nav-group-grid-2": {
+      "repeatable": [
+        {
+          "_id": "to_OIg_NLx",
+          "a-grid": "Grid",
+          "a-grid-href": "https://folex-astro.pages.dev/blog/"
+        },
+        {
+          "_id": "Il5UUUE6b8",
+          "a-grid": "Creative",
+          "a-grid-href": "https://folex-astro.pages.dev/blog/creative/"
+        },
+        {
+          "_id": "LmAj7pN6Qf",
+          "a-grid": "Single",
+          "a-grid-href": "https://folex-astro.pages.dev/blog/custom-blog-slug/"
+        }
+      ]
+    },
+    "nav-a-elementsnew": {
+      "html": "<p>Elements<span class=\"badge badge-accent\">NEW</span></p>",
+      "value": [
+        {
+          "_key": "7CIYNFpTF0l5",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "mEMJWQsuku8U",
+              "text": "Elements",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "2GrZSPlmwnso",
+              "text": "NEW",
+              "_type": "span",
+              "marks": [
+                "9tPtVUwlweys"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "9tPtVUwlweys",
+              "_type": "styled",
+              "className": "badge badge-accent"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-a-french-href": "/fr/privacy-policy/",
+    "nav-a-get-started": "Get Started",
+    "nav-group-masonry": {
+      "repeatable": [
+        {
+          "_id": "PNcJKSgIwj",
+          "a-masonry": "masonry",
+          "a-masonry-href": "https://folex-astro.pages.dev/portfolio/"
+        },
+        {
+          "_id": "EyQ3ukx34c",
+          "a-masonry": "Gallery",
+          "a-masonry-href": "https://folex-astro.pages.dev/portfolio/gallery/"
+        },
+        {
+          "_id": "F_SyIlq9m1",
+          "a-masonry": "Slider",
+          "a-masonry-href": "https://folex-astro.pages.dev/portfolio/slider/"
+        },
+        {
+          "_id": "ezoOzOLVPD",
+          "a-masonry": "Full Width",
+          "a-masonry-href": "https://folex-astro.pages.dev/portfolio/full-width/"
+        },
+        {
+          "_id": "-zCqZ2Jgbr",
+          "a-masonry": "Single",
+          "a-masonry-href": "https://folex-astro.pages.dev/portfolio/custom-portfolio-slug/"
+        }
+      ]
+    },
+    "nav-group-pricing": {
+      "repeatable": [
+        {
+          "_id": "wr1zZfV3-3",
+          "a-pricing": "Pricing",
+          "a-pricing-href": "https://folex-astro.pages.dev/pricing/"
+        },
+        {
+          "_id": "W6-b9BgxZN",
+          "a-pricing": "Team",
+          "a-pricing-href": "https://folex-astro.pages.dev/team/"
+        },
+        {
+          "_id": "5HRffGtUhv",
+          "a-pricing": "Team Single",
+          "a-pricing-href": "https://folex-astro.pages.dev/team/daniyel-karlos/"
+        },
+        {
+          "_id": "72kRbVEPsQ",
+          "a-pricing": "Faqs",
+          "a-pricing-href": "https://folex-astro.pages.dev/faq/"
+        },
+        {
+          "_id": "QNZORIvwFD",
+          "a-pricing": "Contact",
+          "a-pricing-href": "https://folex-astro.pages.dev/contact/"
+        },
+        {
+          "_id": "KyCl7E4fGS",
+          "a-pricing": "Terms & Conditions",
+          "a-pricing-href": "https://folex-astro.pages.dev/terms-conditions/"
+        },
+        {
+          "_id": "7vyQAwwf90",
+          "a-pricing": "404",
+          "a-pricing-href": "https://folex-astro.pages.dev/404/"
+        }
+      ]
+    },
+    "nav-span-services": "Services",
+    "privacy-li-others": {
+      "html": "others",
+      "value": [
+        {
+          "_key": "WL3Y8jkJTfU2",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "89vuDC7smtqB",
+              "text": "others",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-a-about-us-href": "https://folex-astro.pages.dev/about/",
+    "fixed-a-download-now": {
+      "href": "https://getastrothemes.com/astro-themes/folex-lite/",
+      "label": "Download Now"
+    },
+    "nav-button-menu-aria": "Menu",
+    "nav-a-elementsnew-href": "https://folex-astro.pages.dev/elements/",
+    "fixed-a-buy-pro-version": {
+      "href": "https://getastrothemes.com/astro-themes/folex/",
+      "label": "Buy PRO Version"
+    },
+    "nav-a-startup-agencyfree": {
+      "html": "<p>Startup Agency<span class=\"badge badge-success\">FREE</span></p>",
+      "value": [
+        {
+          "_key": "0CmNrlUqtscX",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "wwDgLV5usIdP",
+              "text": "Startup Agency",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "kKRpTLKXEkQ4",
+              "text": "FREE",
+              "_type": "span",
+              "marks": [
+                "iKhEoPDR8zaj"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "iKhEoPDR8zaj",
+              "_type": "styled",
+              "className": "badge badge-success"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-group-digital-agency": {
+      "repeatable": [
+        {
+          "_id": "hJ12CN-w5P",
+          "a-digital-agency": "Digital Agency",
+          "a-digital-agency-href": "https://folex-astro.pages.dev/"
+        },
+        {
+          "_id": "Ey2w0UmmgH",
+          "a-digital-agency": "Creative Agency",
+          "a-digital-agency-href": "https://folex-astro.pages.dev/creative-agency/"
+        },
+        {
+          "_id": "BDB5whnbu0",
+          "a-digital-agency": "Personal Portfolio",
+          "a-digital-agency-href": "https://folex-astro.pages.dev/personal-portfolio/"
+        }
+      ]
+    },
+    "privacy-h1-privacy-policy": "Privacy Policy",
+    "nav-img-brand-logo-of-folex": {
+      "id": "7fa2f41a-d326-4a38-95f0-61a75af424f5",
+      "url": "https://cdn.bettercms.ai/media/7fa2f41a-d326-4a38-95f0-61a75af424f5/logo.svg?v=1",
+      "name": "logo.svg",
+      "altText": "Brand logo of folex"
+    },
+    "nav-img-brand-logo-of-folex-2": {
+      "id": "d31a3dfd-04ab-4f62-9a73-28e51a4d1702",
+      "url": "https://cdn.bettercms.ai/media/d31a3dfd-04ab-4f62-9a73-28e51a4d1702/logo-light.svg?v=1",
+      "name": "logo-light.svg",
+      "altText": "Brand logo of folex"
+    },
+    "nav-a-brand-logo-of-folex-href": "/",
+    "privacy-body-effective-date-july-2022": {
+      "html": "<p><strong>Effective Date: July, 2022</strong></p><p>Welcome to Folex (“we,” “our,” or “us”). Your privacy is important to us, and we are committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website, <a href=\"https://www.folex.com\">https://www.folex.com</a> (“Website”).</p><h3>Information We Collect</h3><p>We collect two types of information from you:</p><ul><li><strong>Personal Information:</strong><ul><li>Name</li><li>Email address</li><li>Billing information (e.g., credit card details)</li><li>Any information you provide voluntarily through forms, surveys, or account creation</li></ul></li><li><strong>Non-Personal Information:</strong><ul><li>IP address</li><li>Browser type</li><li>Operating system</li><li>Pages visited and time spent on our site</li><li>Referring website</li></ul></li></ul><h3>How We Use Your Information</h3><p>We use the information we collect for the following purposes:</p><ul><li>To provide and improve our services</li><li>To process transactions and send receipts</li><li>To send you updates, promotions, and service-related communications</li><li>To personalize your experience on our Website</li><li>To comply with legal obligations</li><li>To detect and prevent fraudulent activity</li></ul><h3>Cookies and Tracking Technologies</h3><p>We use cookies and similar tracking technologies to enhance your experience on our Website. These include:</p><ul><li><strong>Essential Cookies:</strong> Required for the operation of our Website.</li><li><strong>Performance Cookies:</strong> Help us understand how you use our site.</li><li><strong>Marketing Cookies:</strong> Track your browsing behavior for targeted advertising.</li></ul><p>You can control cookies through your browser settings.</p><h3>Sharing of Information</h3><p>We do not sell, rent, or trade your personal information. However, we may share your information with:</p><ul><li><strong>Service Providers:</strong> Third-party companies that help us operate our Website and provide services.</li><li><strong>Legal Authorities:</strong> When required by law or to protect our rights and property.</li><li><strong>Business Transfers:</strong> In case of a merger, acquisition, or sale of assets.</li></ul><h3>Data Security</h3><p>We implement industry-standard security measures to protect your data. However, no method of transmission over the Internet or electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your personal information, we cannot guarantee absolute security.</p><h3>Your Rights</h3><p>Depending on your location, you may have the following rights regarding your personal information:</p><ul><li>Access your data</li><li>Correct or update your data</li><li>Request deletion of your data</li><li>Restrict processing of your data</li><li>Withdraw consent for data usage</li></ul><p>To exercise your rights, please contact us at <a href=\"mailto:privacy@folex.com\">privacy@folex.com</a>.</p><h3>Third-Party Links</h3><p>Our Website may contain links to third-party websites. We are not responsible for the privacy practices of these websites. We encourage you to review their privacy policies before providing any personal information.</p><h3>Children’s Privacy</h3><p>Our Website is not intended for individuals under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we have collected such information, please contact us immediately.</p><h3>Changes to This Privacy Policy</h3><p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated “Effective Date.” We encourage you to review this Privacy Policy periodically.</p><h3>Contact Us</h3><p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p><p>Folex Email: <a href=\"mailto:privacy@folex.com\">privacy@folex.com</a> Address: 123 Folex Lane, Imaginary City, IC 12345, USA</p><p>Thank you for trusting Folex with your personal information!</p>",
+      "value": [
+        {
+          "_key": "BGh4KPAtJsC2",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "D8gsw3c5Y4kT",
+              "text": "Effective Date: July, 2022",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "s9E3djI4LeLt",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Zj0fPOnwh36Y",
+              "text": "Welcome to Folex (“we,” “our,” or “us”). Your privacy is important to us, and we are committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, and safeguard your information when you visit our website, ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "eCE1k4YidUB3",
+              "text": "https://www.folex.com",
+              "_type": "span",
+              "marks": [
+                "VbgzwTmjT3PC"
+              ]
+            },
+            {
+              "_key": "J2zwqx1GOndb",
+              "text": " (“Website”).",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "VbgzwTmjT3PC",
+              "href": "https://www.folex.com",
+              "_type": "link"
+            }
+          ]
+        },
+        {
+          "_key": "WOM2jzZbUvyU",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "OiPUj5HqnW7B",
+              "text": "Information We Collect",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "W3sQnVqtiyaS",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "1Vf4T6zaRTdq",
+              "text": "We collect two types of information from you:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "l5dAXPOwVO9o",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "S0nngqnAjhrA",
+              "text": "Personal Information:",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "5iO2i5ErVKyD",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "R7zXmdWw99jq",
+              "text": "Name",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "xQD2TR6OudoM",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ccN5TFcL3cla",
+              "text": "Email address",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "nuWkIwAeZUyQ",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Yi3Avohxyumn",
+              "text": "Billing information (e.g., credit card details)",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "ZCkq4Y4wXJpx",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "b9FGURehDVOv",
+              "text": "Any information you provide voluntarily through forms, surveys, or account creation",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "1UL1Zj84r2Yc",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "IefRqtSOvNjo",
+              "text": "Non-Personal Information:",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "BMW7TghpEI3o",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "I93yUAKKLget",
+              "text": "IP address",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "AdlWbcpFpc4R",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "c0OHT4FgZTAS",
+              "text": "Browser type",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "pHVWeZWyQ0BY",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "4ssGbhx6K0Qc",
+              "text": "Operating system",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "cAHIl8ZmzCCC",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "7ZQwVN8lt8XU",
+              "text": "Pages visited and time spent on our site",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "0YwhLQuaOXUw",
+          "_type": "block",
+          "level": 2,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "jrfna01lqlQF",
+              "text": "Referring website",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "rTi4Hokh8fnw",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "J10A9GIJORqD",
+              "text": "How We Use Your Information",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "uBe2k9eaWxdg",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ActMbClLhdW7",
+              "text": "We use the information we collect for the following purposes:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "ltIo1XfG14ax",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "0JxqOOvGyBkX",
+              "text": "To provide and improve our services",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "VDUa8jWvXWGh",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "VQlz6Mf1reL4",
+              "text": "To process transactions and send receipts",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "IytmONwGBC7A",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "eBScQqmQ5Rdb",
+              "text": "To send you updates, promotions, and service-related communications",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "PjLjyIgCQp6d",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "NeGv2dsGUi5i",
+              "text": "To personalize your experience on our Website",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "snZ5d468KY1S",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "8Rz5ROOxqQDf",
+              "text": "To comply with legal obligations",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "C7s08aUJbrUE",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "GjudCoGdYkPM",
+              "text": "To detect and prevent fraudulent activity",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "BOKOvPI4bQqq",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "3oevlGskhIdC",
+              "text": "Cookies and Tracking Technologies",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "ucQ7c3oSt1fP",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "SaZSAtKyxWwA",
+              "text": "We use cookies and similar tracking technologies to enhance your experience on our Website. These include:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "eD5ho7f6ZN0f",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "lL3SFrr48xy4",
+              "text": "Essential Cookies:",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "bU1mC8DKK1vG",
+              "text": " Required for the operation of our Website.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "jVTBA076277O",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "XsbjEFcesRBF",
+              "text": "Performance Cookies:",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "BPMlHNzq3qMK",
+              "text": " Help us understand how you use our site.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "LeUVkGDjeFas",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "mwt8wwJ3XbNJ",
+              "text": "Marketing Cookies:",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "Ww6TxhepOmbh",
+              "text": " Track your browsing behavior for targeted advertising.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "iq0wjb1JhBP6",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "xswSsig8Pfoe",
+              "text": "You can control cookies through your browser settings.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "V4L1ah6pNDGN",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "AGpB4dQ5q4SM",
+              "text": "Sharing of Information",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "S2w8zzujZzum",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "etZtlQ1cgJKB",
+              "text": "We do not sell, rent, or trade your personal information. However, we may share your information with:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "pRIavW3R66Uu",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ASDvXc6MiT1t",
+              "text": "Service Providers:",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "9V5LgmYhiCFi",
+              "text": " Third-party companies that help us operate our Website and provide services.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "TILEfk2aI9lL",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "R7oquHno7wXv",
+              "text": "Legal Authorities:",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "VzkbCMZ4Bkjm",
+              "text": " When required by law or to protect our rights and property.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "HeACUEXagTB8",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "KJ3TqsflsUhq",
+              "text": "Business Transfers:",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "02uMgzFDesbn",
+              "text": " In case of a merger, acquisition, or sale of assets.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "UN3gpQLwe6dA",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "FYb3LhgeeeQm",
+              "text": "Data Security",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "136dEfUr2oJ3",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "vFBmS8O7euEk",
+              "text": "We implement industry-standard security measures to protect your data. However, no method of transmission over the Internet or electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your personal information, we cannot guarantee absolute security.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "YDkCrgrHVP6Q",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "qE2KTUjNLTmS",
+              "text": "Your Rights",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "Mi2xgmziQlOt",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "bNaMOQzN3zdw",
+              "text": "Depending on your location, you may have the following rights regarding your personal information:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "xBG4u75VCFcD",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "FaZhBfHvvAK5",
+              "text": "Access your data",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "RiGGjHqvqjQx",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ooDf62GGb4Sb",
+              "text": "Correct or update your data",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "cHivRFmUhpZC",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "8pk74rvtBMSZ",
+              "text": "Request deletion of your data",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "42q2iVnDGZ3Q",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "BEJd3TwhMYQM",
+              "text": "Restrict processing of your data",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "e7zcyLB5xXLz",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "GHudt3SZb7nW",
+              "text": "Withdraw consent for data usage",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "YR38uylIyTkk",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Yf7a5UdGgEhM",
+              "text": "To exercise your rights, please contact us at ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "5SmLyNC1xmXO",
+              "text": "privacy@folex.com",
+              "_type": "span",
+              "marks": [
+                "gqsC0RCSQQYT"
+              ]
+            },
+            {
+              "_key": "tg91scrseeyF",
+              "text": ".",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "gqsC0RCSQQYT",
+              "href": "mailto:privacy@folex.com",
+              "_type": "link"
+            }
+          ]
+        },
+        {
+          "_key": "f6jnEuYKhAl8",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "U3y95dcacIyx",
+              "text": "Third-Party Links",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "UlnUG3LvOfoh",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "2anJZ8FYjwBH",
+              "text": "Our Website may contain links to third-party websites. We are not responsible for the privacy practices of these websites. We encourage you to review their privacy policies before providing any personal information.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "hTCmyiSZ59FD",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "fX1Ok66qudSm",
+              "text": "Children’s Privacy",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "1sNmmXtNGiMS",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "fAKOIprFEwNm",
+              "text": "Our Website is not intended for individuals under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we have collected such information, please contact us immediately.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "x2mQACUuIJ86",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "O5inWLPxGUHN",
+              "text": "Changes to This Privacy Policy",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "b631dCK0yHYl",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "N6c6MWhfJPW7",
+              "text": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated “Effective Date.” We encourage you to review this Privacy Policy periodically.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "2RK4PvvdECOu",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "vkGhTALmr4qs",
+              "text": "Contact Us",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "XvJ7VyR78gFq",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "zHmPa6uT2SFF",
+              "text": "If you have any questions or concerns about this Privacy Policy, please contact us at:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "Tc2n36zOwn0i",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "VrhpGN1Ga5og",
+              "text": "Folex Email: ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "r0EbvLyGGDff",
+              "text": "privacy@folex.com",
+              "_type": "span",
+              "marks": [
+                "DMIfNTHWVE28"
+              ]
+            },
+            {
+              "_key": "u8Bjw1kLyOBT",
+              "text": " Address: 123 Folex Lane, Imaginary City, IC 12345, USA",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "DMIfNTHWVE28",
+              "href": "mailto:privacy@folex.com",
+              "_type": "link"
+            }
+          ]
+        },
+        {
+          "_key": "ldfvZ1NFybT2",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "L0jpPLgGlQhz",
+              "text": "Thank you for trusting Folex with your personal information!",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    }
+  }
+}

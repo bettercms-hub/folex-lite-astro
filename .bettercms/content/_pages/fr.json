@@ -1,0 +1,61 @@
+{
+  "id": "881c4a52-8459-459a-9cd8-5c0b6d969b62",
+  "slug": "fr",
+  "title": "Folex - Creative Agency & Personal Portfolio Business Theme",
+  "blocks": [
+    {
+      "id": "aK1K4pEd6KclQTBWZUzi7",
+      "type": "component",
+      "label": "Nous",
+      "props": {
+        "bind": "nous",
+        "componentId": "fb2ff1fc-58e1-4b33-8f6d-8db6c9255cf4"
+      }
+    },
+    {
+      "id": "cwEZfDPRhtOFFezLsTps3",
+      "type": "component",
+      "label": "Sec2",
+      "props": {
+        "bind": "sec2",
+        "componentId": "a28b5a66-5f7e-41c6-9fa1-afd470440e6a"
+      }
+    },
+    {
+      "id": "tLfJruITTHc-KQBQuImXk",
+      "type": "component",
+      "label": "Services",
+      "props": {
+        "bind": "services",
+        "componentId": "bb9d7701-af7c-40ea-a389-54b1b347f509"
+      }
+    },
+    {
+      "id": "AZgnfFb42tXIMnf4NhJFU",
+      "type": "component",
+      "label": "Projects",
+      "props": {
+        "bind": "projects",
+        "componentId": "7c87ec4c-678c-4f9a-9e59-207b1967271b"
+      }
+    },
+    {
+      "id": "CDdGi0tVbUAdcmDxWvqyx",
+      "type": "component",
+      "label": "Pricing",
+      "props": {
+        "bind": "pricing",
+        "componentId": "c4556b07-eb0d-428e-9328-32325a8c78dd"
+      }
+    },
+    {
+      "id": "2xy6fmou-McpBUWLOdUBs",
+      "type": "component",
+      "label": "Fixed",
+      "props": {
+        "bind": "fixed",
+        "componentId": "a924aed8-9461-4d6e-b374-bad5b3c5187e"
+      }
+    }
+  ]
+}

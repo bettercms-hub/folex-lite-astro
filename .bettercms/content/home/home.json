@@ -1,0 +1,1082 @@
+{
+  "id": "352148fd-1216-4661-9c04-d6c3faf46c78",
+  "model": "home",
+  "slug": "home",
+  "locale": null,
+  "data": {
+    "nav-a-home": "Home",
+    "nav-span-en": "en",
+    "nav-a-french": "french",
+    "nav-icon-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJ3LTQiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxwYXRoIGQ9Ik0xLjI4OTA2IDMuNzU4MjdIMTAuNzcyM002LjAzMDY3IDIuMTc3NzNWMy43NTgyN004LjY2NDkgMTQuODIyTDExLjgyNiA3LjQ0NjE5TDE0Ljk4NyAxNC44MjJNOS42MzYyNyAxMi43MTQ2SDE0LjAxNTdNOC45NzExMyAzLjc1ODI3QzguOTcxMTMgMy43NTgyNyA4LjE3MDk4IDYuODUzNDkgNi4yNjExNyA5LjE5MTM2QzQuMzUxMzUgMTEuNTI5MiAyLjM0Mjc1IDEyLjcxNDYgMi4zNDI3NSAxMi43MTQ2IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuMDUzNjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPgogIDxwYXRoIGQ9Ik04LjEzNjY0IDExLjEzMzdDOC4xMzY2NCAxMS4xMzM3IDYuOTg0MTYgMTAuMjQ0NiA1Ljc2NTgzIDguNjY0MUM0LjU0NzUgNy4wODM1NiAzLjkyMTg4IDUuODY1MjMgMy45MjE4OCA1Ljg2NTIzIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuMDUzNjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "nav-span-blog": "Blog",
+    "nav-a-about-us": "About Us",
+    "nav-group-grid": {
+      "repeatable": [
+        {
+          "_id": "gHE8BJvMTw",
+          "a-grid": "Grid",
+          "a-grid-href": "https://folex-astro.pages.dev/services/"
+        },
+        {
+          "_id": "IlzEFrEpis",
+          "a-grid": "Two Column",
+          "a-grid-href": "https://folex-astro.pages.dev/services/two-column/"
+        },
+        {
+          "_id": "-FeeCF71jc",
+          "a-grid": "Accordion",
+          "a-grid-href": "https://folex-astro.pages.dev/services/accordion/"
+        },
+        {
+          "_id": "wr-ZC6jVA8",
+          "a-grid": "Single",
+          "a-grid-href": "https://folex-astro.pages.dev/services/branding-design/"
+        }
+      ]
+    },
+    "nav-span-pages": "Pages",
+    "nav-icon-icon-2": {
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBjbGFzcz0idGV4dC1saWdodCIgd2lkdGg9IjI0cHgiIGhlaWdodD0iMjRweCIgdmlld0JveD0iMCAwIDI0IDI0IiB2ZXJzaW9uPSIxLjEiIHhtbDpzcGFjZT0icHJlc2VydmUiIGZpbGw9ImN1cnJlbnRDb2xvciI+PGcgaWQ9IlNWR1JlcG9fYmdDYXJyaWVyIiBzdHJva2Utd2lkdGg9IjAiPjwvZz48ZyBpZD0iU1ZHUmVwb190cmFjZXJDYXJyaWVyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjwvZz48ZyBpZD0iU1ZHUmVwb19pY29uQ2FycmllciI+PHN0eWxlIHR5cGU9InRleHQvY3NzIj4KICAgICAgICAgICAgLnN0MCB7CiAgICAgICAgICAgICAgb3BhY2l0eTogMC4yOwogICAgICAgICAgICAgIGZpbGw6IG5vbmU7CiAgICAgICAgICAgICAgc3Ryb2tlLXdpZHRoOiA1ZS0yOwogICAgICAgICAgICAgIHN0cm9rZS1taXRlcmxpbWl0OiAxMDsKICAgICAgICAgICAgfQogICAgICAgICAgPC9zdHlsZT48ZyBpZD0iZ3JpZF9zeXN0ZW0iPjwvZz48ZyBpZD0iX2ljb25zIj48cGF0aCBkPSJNNS4zLDE4LjdDNS41LDE4LjksNS43LDE5LDYsMTlzMC41LTAuMSwwLjctMC4zbDUuMy01LjNsNS4zLDUuM2MwLjIsMC4yLDAuNSwwLjMsMC43LDAuM3MwLjUtMC4xLDAuNy0wLjMgYzAuNC0wLjQsMC40LTEsMC0xLjRMMTMuNCwxMmw1LjMtNS4zYzAuNC0wLjQsMC40LTEsMC0xLjRzLTEtMC40LTEuNCwwTDEyLDEwLjZMNi43LDUuM2MtMC40LTAuNC0xLTAuNC0xLjQsMHMtMC40LDEsMCwxLjQgbDUuMyw1LjNsLTUuMyw1LjNDNC45LDE3LjcsNC45LDE4LjMsNS4zLDE4Ljd6Ij48L3BhdGg+PC9nPjwvZz48L3N2Zz4=",
+      "altText": ""
+    },
+    "nav-group-grid-2": {
+      "repeatable": [
+        {
+          "_id": "JaPlpOO4Sh",
+          "a-grid": "Grid",
+          "a-grid-href": "https://folex-astro.pages.dev/blog/"
+        },
+        {
+          "_id": "iZ_DYmntIG",
+          "a-grid": "Creative",
+          "a-grid-href": "https://folex-astro.pages.dev/blog/creative/"
+        },
+        {
+          "_id": "LERfzmHkE3",
+          "a-grid": "Single",
+          "a-grid-href": "https://folex-astro.pages.dev/blog/custom-blog-slug/"
+        }
+      ]
+    },
+    "nav-a-elementsnew": {
+      "html": "<p>Elements<span class=\"badge badge-accent\">NEW</span></p>",
+      "value": [
+        {
+          "_key": "MuxJtTYm3V46",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "4uf9uDVRhT1Q",
+              "text": "Elements",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "N9LTlglreejA",
+              "text": "NEW",
+              "_type": "span",
+              "marks": [
+                "h7RoJpEZotvG"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "h7RoJpEZotvG",
+              "_type": "styled",
+              "className": "badge badge-accent"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-a-french-href": "/fr/",
+    "nav-a-get-started": "Get Started",
+    "nav-group-masonry": {
+      "repeatable": [
+        {
+          "_id": "uTlzbxwkxz",
+          "a-masonry": "masonry",
+          "a-masonry-href": "https://folex-astro.pages.dev/portfolio/"
+        },
+        {
+          "_id": "vmJSwMsfrR",
+          "a-masonry": "Gallery",
+          "a-masonry-href": "https://folex-astro.pages.dev/portfolio/gallery/"
+        },
+        {
+          "_id": "tVhILIyri5",
+          "a-masonry": "Slider",
+          "a-masonry-href": "https://folex-astro.pages.dev/portfolio/slider/"
+        },
+        {
+          "_id": "mUXcwnRC1L",
+          "a-masonry": "Full Width",
+          "a-masonry-href": "https://folex-astro.pages.dev/portfolio/full-width/"
+        },
+        {
+          "_id": "vI4OcLzgTN",
+          "a-masonry": "Single",
+          "a-masonry-href": "https://folex-astro.pages.dev/portfolio/custom-portfolio-slug/"
+        }
+      ]
+    },
+    "nav-group-pricing": {
+      "repeatable": [
+        {
+          "_id": "qVhyWB0jbj",
+          "a-pricing": "Pricing",
+          "a-pricing-href": "https://folex-astro.pages.dev/pricing/"
+        },
+        {
+          "_id": "Ubo2M2b2dc",
+          "a-pricing": "Team",
+          "a-pricing-href": "https://folex-astro.pages.dev/team/"
+        },
+        {
+          "_id": "89nb5Bq5Ou",
+          "a-pricing": "Team Single",
+          "a-pricing-href": "https://folex-astro.pages.dev/team/daniyel-karlos/"
+        },
+        {
+          "_id": "F_ySiI_Um-",
+          "a-pricing": "Faqs",
+          "a-pricing-href": "https://folex-astro.pages.dev/faq/"
+        },
+        {
+          "_id": "AtFKLfW5Au",
+          "a-pricing": "Contact",
+          "a-pricing-href": "https://folex-astro.pages.dev/contact/"
+        },
+        {
+          "_id": "l3LSqv4k-U",
+          "a-pricing": "Terms & Conditions",
+          "a-pricing-href": "https://folex-astro.pages.dev/terms-conditions/"
+        },
+        {
+          "_id": "uoloHxKC-4",
+          "a-pricing": "404",
+          "a-pricing-href": "https://folex-astro.pages.dev/404/"
+        }
+      ]
+    },
+    "nav-span-services": "Services",
+    "nav-a-about-us-href": "https://folex-astro.pages.dev/about/",
+    "fixed-a-download-now": {
+      "href": "https://getastrothemes.com/astro-themes/folex-lite/",
+      "label": "Download Now"
+    },
+    "nav-button-menu-aria": "Menu",
+    "nav-a-elementsnew-href": "https://folex-astro.pages.dev/elements/",
+    "pricing-group-personal": {
+      "repeatable": [
+        {
+          "_id": "ETSphXoQG7",
+          "div-180mo": {
+            "html": "$180<span class=\"text-lg\">/mo</span>",
+            "value": [
+              {
+                "_key": "AwzQy5InHvnm",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "VtWBUr3X0cqi",
+                    "text": "$180",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "PM1CzDOedYY9",
+                    "text": "/mo",
+                    "_type": "span",
+                    "marks": [
+                      "yJi8GR1hqCYV"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "yJi8GR1hqCYV",
+                    "_type": "styled",
+                    "className": "text-lg"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "h3-personal": "Personal",
+          "span-web-design": "WEB DESIGN",
+          "span-web-mobile": "WEB & MOBILE",
+          "a-choose-this-plan": {
+            "href": "/",
+            "label": "CHOOSE THIS PLAN"
+          },
+          "p-we-care-about-their": {
+            "html": "We care about their success. For us real relationships feel real",
+            "value": [
+              {
+                "_key": "KZpI6vedztwb",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "QOxlfV6I27il",
+                    "text": "We care about their success. For us real relationships feel real",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "span-best-hosting-ever": "BEST HOSTING EVER",
+          "span-free-custom-domain": "FREE CUSTOM DOMAIN",
+          "span-outstanding-support": "OUTSTANDING SUPPORT"
+        },
+        {
+          "_id": "NG1zc3Dp3Y",
+          "div-180mo": {
+            "html": "$180<span class=\"text-lg\">/mo</span>",
+            "value": [
+              {
+                "_key": "qonzCgeh0NAz",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "dpPGHk8nwpbk",
+                    "text": "$180",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "LwfjmFMBY1bv",
+                    "text": "/mo",
+                    "_type": "span",
+                    "marks": [
+                      "nsjVS4xqRKHB"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "nsjVS4xqRKHB",
+                    "_type": "styled",
+                    "className": "text-lg"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "h3-personal": "Startup",
+          "span-web-design": "WEB DESIGN",
+          "span-web-mobile": "WEB & MOBILE",
+          "a-choose-this-plan": {
+            "href": "/",
+            "label": "CHOOSE THIS PLAN"
+          },
+          "p-we-care-about-their": {
+            "html": "We care about their success. For us real relationships feel real",
+            "value": [
+              {
+                "_key": "cCSZbe4tJkPC",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "bgoGrr6l8wnt",
+                    "text": "We care about their success. For us real relationships feel real",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "span-best-hosting-ever": "BEST HOSTING EVER",
+          "span-free-custom-domain": "FREE CUSTOM DOMAIN",
+          "span-outstanding-support": "OUTSTANDING SUPPORT"
+        },
+        {
+          "_id": "hQzk_uJOM-",
+          "div-180mo": {
+            "html": "$180<span class=\"text-lg\">/mo</span>",
+            "value": [
+              {
+                "_key": "dSJz2Rp9AG0u",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ax8UCjepcJoX",
+                    "text": "$180",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "0cIEGRNaa14q",
+                    "text": "/mo",
+                    "_type": "span",
+                    "marks": [
+                      "K5aprOv6AUqS"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "K5aprOv6AUqS",
+                    "_type": "styled",
+                    "className": "text-lg"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "h3-personal": "Corporate",
+          "span-web-design": "WEB DESIGN",
+          "span-web-mobile": "WEB & MOBILE",
+          "a-choose-this-plan": {
+            "href": "/",
+            "label": "CHOOSE THIS PLAN"
+          },
+          "p-we-care-about-their": {
+            "html": "We care about their success. For us real relationships feel real",
+            "value": [
+              {
+                "_key": "RRBbSI9U9wnp",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "VJxmknsVYC51",
+                    "text": "We care about their success. For us real relationships feel real",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "span-best-hosting-ever": "BEST HOSTING EVER",
+          "span-free-custom-domain": "FREE CUSTOM DOMAIN",
+          "span-outstanding-support": "OUTSTANDING SUPPORT"
+        }
+      ]
+    },
+    "fixed-a-buy-pro-version": {
+      "href": "https://getastrothemes.com/astro-themes/folex/",
+      "label": "Buy PRO Version"
+    },
+    "sec1-h1-we-help-to-grow": {
+      "html": "<h1>We Help to Grow<br/>Your Business</h1>",
+      "value": [
+        {
+          "_key": "JUfCmK1bOxDa",
+          "_type": "block",
+          "style": "h1",
+          "children": [
+            {
+              "_key": "VJYgY9tAcnVZ",
+              "text": "We Help to Grow",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "TkPgex62MhzY",
+              "text": "\n",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "pNbHvRiRoBi8",
+              "text": "Your Business",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-a-startup-agencyfree": {
+      "html": "<p>Startup Agency<span class=\"badge badge-success\">FREE</span></p>",
+      "value": [
+        {
+          "_key": "5sVzEnSl4vqm",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "5rovavEomcnO",
+              "text": "Startup Agency",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "K4B8ERfL9YB4",
+              "text": "FREE",
+              "_type": "span",
+              "marks": [
+                "HmFPfygdsdR3"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "HmFPfygdsdR3",
+              "_type": "styled",
+              "className": "badge badge-success"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-group-digital-agency": {
+      "repeatable": [
+        {
+          "_id": "jQTedAuH7w",
+          "a-digital-agency": "Digital Agency",
+          "a-digital-agency-href": "https://folex-astro.pages.dev/"
+        },
+        {
+          "_id": "n67Vqu9_bC",
+          "a-digital-agency": "Creative Agency",
+          "a-digital-agency-href": "https://folex-astro.pages.dev/creative-agency/"
+        },
+        {
+          "_id": "C63s7pk5G-",
+          "a-digital-agency": "Personal Portfolio",
+          "a-digital-agency-href": "https://folex-astro.pages.dev/personal-portfolio/"
+        }
+      ]
+    },
+    "sec1-img-we-help-to-grow": {
+      "id": "4d18dd95-c2d2-4c55-9871-a42310f4da59",
+      "url": "https://cdn.bettercms.ai/media/4d18dd95-c2d2-4c55-9871-a42310f4da59/startup.webp?v=1",
+      "name": "startup.webp",
+      "altText": "We Help to Grow <br /> Your Business"
+    },
+    "services-h2-what-we-can-do": "What We Can Do for Our Clients",
+    "nav-img-brand-logo-of-folex": {
+      "id": "d31a3dfd-04ab-4f62-9a73-28e51a4d1702",
+      "url": "https://cdn.bettercms.ai/media/d31a3dfd-04ab-4f62-9a73-28e51a4d1702/logo-light.svg?v=1",
+      "name": "logo-light.svg",
+      "altText": "Brand logo of folex"
+    },
+    "sec2-group-example-alt-text": {
+      "repeatable": [
+        {
+          "_id": "CXu2ky7Z76",
+          "img-example-alt-text": {
+            "id": "aceef4da-b15c-4bdc-bdf8-3494e24951f1",
+            "url": "https://cdn.bettercms.ai/media/aceef4da-b15c-4bdc-bdf8-3494e24951f1/1.svg?v=1",
+            "name": "1.svg",
+            "altText": "example alt text"
+          },
+          "img-example-alt-text-2": {
+            "id": "aceef4da-b15c-4bdc-bdf8-3494e24951f1",
+            "url": "https://cdn.bettercms.ai/media/aceef4da-b15c-4bdc-bdf8-3494e24951f1/1.svg?v=1",
+            "name": "1.svg",
+            "altText": "example alt text"
+          }
+        },
+        {
+          "_id": "DzQ6L-97d-",
+          "img-example-alt-text": {
+            "id": "8e21c34a-a899-47ce-86e4-d90d2bde0bd7",
+            "url": "https://cdn.bettercms.ai/media/8e21c34a-a899-47ce-86e4-d90d2bde0bd7/2.svg?v=1",
+            "name": "2.svg",
+            "altText": "example alt text"
+          },
+          "img-example-alt-text-2": {
+            "id": "8e21c34a-a899-47ce-86e4-d90d2bde0bd7",
+            "url": "https://cdn.bettercms.ai/media/8e21c34a-a899-47ce-86e4-d90d2bde0bd7/2.svg?v=1",
+            "name": "2.svg",
+            "altText": "example alt text"
+          }
+        },
+        {
+          "_id": "XJ-wW5W0o7",
+          "img-example-alt-text": {
+            "id": "a81c5bc9-2d40-4660-88d0-8f36cf10b67c",
+            "url": "https://cdn.bettercms.ai/media/a81c5bc9-2d40-4660-88d0-8f36cf10b67c/3.svg?v=1",
+            "name": "3.svg",
+            "altText": "example alt text"
+          },
+          "img-example-alt-text-2": {
+            "id": "a81c5bc9-2d40-4660-88d0-8f36cf10b67c",
+            "url": "https://cdn.bettercms.ai/media/a81c5bc9-2d40-4660-88d0-8f36cf10b67c/3.svg?v=1",
+            "name": "3.svg",
+            "altText": "example alt text"
+          }
+        },
+        {
+          "_id": "OC_LzrvydG",
+          "img-example-alt-text": {
+            "id": "32d614e6-b768-49c5-9ae2-05032a686256",
+            "url": "https://cdn.bettercms.ai/media/32d614e6-b768-49c5-9ae2-05032a686256/4.svg?v=1",
+            "name": "4.svg",
+            "altText": "example alt text"
+          },
+          "img-example-alt-text-2": {
+            "id": "32d614e6-b768-49c5-9ae2-05032a686256",
+            "url": "https://cdn.bettercms.ai/media/32d614e6-b768-49c5-9ae2-05032a686256/4.svg?v=1",
+            "name": "4.svg",
+            "altText": "example alt text"
+          }
+        },
+        {
+          "_id": "v5_B49KZ3j",
+          "img-example-alt-text": {
+            "id": "e72a5860-ecae-423a-ac23-9271189976b3",
+            "url": "https://cdn.bettercms.ai/media/e72a5860-ecae-423a-ac23-9271189976b3/5.svg?v=1",
+            "name": "5.svg",
+            "altText": "example alt text"
+          },
+          "img-example-alt-text-2": {
+            "id": "e72a5860-ecae-423a-ac23-9271189976b3",
+            "url": "https://cdn.bettercms.ai/media/e72a5860-ecae-423a-ac23-9271189976b3/5.svg?v=1",
+            "name": "5.svg",
+            "altText": "example alt text"
+          }
+        },
+        {
+          "_id": "_Wito5xuVL",
+          "img-example-alt-text": {
+            "id": "56634ede-e4d3-4dd4-a5f9-7363f4d6decf",
+            "url": "https://cdn.bettercms.ai/media/56634ede-e4d3-4dd4-a5f9-7363f4d6decf/6.svg?v=1",
+            "name": "6.svg",
+            "altText": "example alt text"
+          },
+          "img-example-alt-text-2": {
+            "id": "56634ede-e4d3-4dd4-a5f9-7363f4d6decf",
+            "url": "https://cdn.bettercms.ai/media/56634ede-e4d3-4dd4-a5f9-7363f4d6decf/6.svg?v=1",
+            "name": "6.svg",
+            "altText": "example alt text"
+          }
+        },
+        {
+          "_id": "avUr4IdtaI",
+          "img-example-alt-text": {
+            "id": "aceef4da-b15c-4bdc-bdf8-3494e24951f1",
+            "url": "https://cdn.bettercms.ai/media/aceef4da-b15c-4bdc-bdf8-3494e24951f1/1.svg?v=1",
+            "name": "1.svg",
+            "altText": "example alt text"
+          },
+          "img-example-alt-text-2": {
+            "id": "aceef4da-b15c-4bdc-bdf8-3494e24951f1",
+            "url": "https://cdn.bettercms.ai/media/aceef4da-b15c-4bdc-bdf8-3494e24951f1/1.svg?v=1",
+            "name": "1.svg",
+            "altText": "example alt text"
+          }
+        },
+        {
+          "_id": "4lRKjclGqS",
+          "img-example-alt-text": {
+            "id": "8e21c34a-a899-47ce-86e4-d90d2bde0bd7",
+            "url": "https://cdn.bettercms.ai/media/8e21c34a-a899-47ce-86e4-d90d2bde0bd7/2.svg?v=1",
+            "name": "2.svg",
+            "altText": "example alt text"
+          },
+          "img-example-alt-text-2": {
+            "id": "8e21c34a-a899-47ce-86e4-d90d2bde0bd7",
+            "url": "https://cdn.bettercms.ai/media/8e21c34a-a899-47ce-86e4-d90d2bde0bd7/2.svg?v=1",
+            "name": "2.svg",
+            "altText": "example alt text"
+          }
+        }
+      ]
+    },
+    "sec1-p-we-are-digital-agency": {
+      "html": "We are digital agency that helps businesses develop immersive and engaging user experiences that drive top level growth",
+      "value": [
+        {
+          "_key": "6fsJDcWKLAIb",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "EQOAQSgkByyb",
+              "text": "We are digital agency that helps businesses develop immersive and engaging user experiences that drive top level growth",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-a-brand-logo-of-folex-href": "/",
+    "services-group-branding-design": {
+      "repeatable": [
+        {
+          "_id": "BbxsbRdPq3",
+          "button-branding-design": "Branding Design",
+          "p-good-website-tells-a": {
+            "html": "Good website tells a story that will make users fully immerse themselves operating",
+            "value": [
+              {
+                "_key": "rWzCWo4BxXSJ",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "PZ2uQoodY403",
+                    "text": "Good website tells a story that will make users fully immerse themselves operating",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "fp1u9sagyG",
+          "button-branding-design": "Web Development",
+          "p-good-website-tells-a": {
+            "html": "A well-designed website narrates a story that deeply engages users and enhances their experience.",
+            "value": [
+              {
+                "_key": "XIMwpgWVgFfK",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "mUb3d4gJS0LU",
+                    "text": "A well-designed website narrates a story that deeply engages users and enhances their experience.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "sG-j8IVuyx",
+          "button-branding-design": "Digital Marketing",
+          "p-good-website-tells-a": {
+            "html": "An effective website narrates a compelling story that deeply engages users, enhancing their experience.",
+            "value": [
+              {
+                "_key": "1p4G4vjv0WBM",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "DpDog5CJpR8j",
+                    "text": "An effective website narrates a compelling story that deeply engages users, enhancing their experience.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "DtPKtIzwaw",
+          "button-branding-design": "Illustration Modelling",
+          "p-good-website-tells-a": {
+            "html": "Good website tells a story that will make users fully immerse themselves operating",
+            "value": [
+              {
+                "_key": "FTUXDakMlaky",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Kc5aPlKbhR9m",
+                    "text": "Good website tells a story that will make users fully immerse themselves operating",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "QfdaSwlqNR",
+          "button-branding-design": "Social Advertising",
+          "p-good-website-tells-a": {
+            "html": "A well-designed website tells a story that deeply engages users, enhancing their experience.",
+            "value": [
+              {
+                "_key": "nW10MrVgohNX",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "vY93jxEVLjHr",
+                    "text": "A well-designed website tells a story that deeply engages users, enhancing their experience.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "NUTSmSxKzg",
+          "button-branding-design": "Content Marketing",
+          "p-good-website-tells-a": {
+            "html": "Good website tells a story that will make users fully immerse themselves operating",
+            "value": [
+              {
+                "_key": "SYScadlm1rpd",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "H8cfBV4hnaoJ",
+                    "text": "Good website tells a story that will make users fully immerse themselves operating",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "projects-group-learn-more-about-money": {
+      "repeatable": [
+        {
+          "_id": "e6DO0meEGu",
+          "li-branding": {
+            "html": "Branding",
+            "value": [
+              {
+                "_key": "vrkaizPqzNgs",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "4VpkP8D72PMx",
+                    "text": "Branding",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "li-marketing": {
+            "html": "Marketing",
+            "value": [
+              {
+                "_key": "So4N8wGetP9R",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "EDMIcKI14AUW",
+                    "text": "Marketing",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "li-development": {
+            "html": "Development",
+            "value": [
+              {
+                "_key": "haaHolrxcQDe",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "4UkmrxFFdvAN",
+                    "text": "Development",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "a-learn-more-about-money-href": "/portfolio/custom-portfolio-slug/",
+          "a-money-laundering-compliance-scanner": {
+            "href": "/portfolio/custom-portfolio-slug/",
+            "label": "Money Laundering Compliance Scanner"
+          },
+          "img-money-laundering-compliance-scanner": {
+            "id": "2be9c9ec-9a82-4bd0-b37f-f3d049490102",
+            "url": "https://cdn.bettercms.ai/media/2be9c9ec-9a82-4bd0-b37f-f3d049490102/1.webp?v=1",
+            "name": "1.webp",
+            "altText": "Money Laundering Compliance Scanner"
+          }
+        },
+        {
+          "_id": "iN5SM-gshq",
+          "li-branding": {
+            "html": "Branding",
+            "value": [
+              {
+                "_key": "i7iWFwUbDR2z",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "mBrllqRDyqTD",
+                    "text": "Branding",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "li-marketing": {
+            "html": "Marketing",
+            "value": [
+              {
+                "_key": "AMC532xDfTan",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "8M4xKXom7JPU",
+                    "text": "Marketing",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "li-development": {
+            "html": "Development",
+            "value": [
+              {
+                "_key": "JO7gzTNCxZMz",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Adnz8BRVbR6P",
+                    "text": "Development",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "a-learn-more-about-money-href": "/portfolio/portfolio-02/",
+          "a-money-laundering-compliance-scanner": {
+            "href": "/portfolio/portfolio-02/",
+            "label": "Optimizing Supply Chain Efficiency"
+          },
+          "img-money-laundering-compliance-scanner": {
+            "id": "f82613b0-efdd-4dde-83fe-02e84b9d3a94",
+            "url": "https://cdn.bettercms.ai/media/f82613b0-efdd-4dde-83fe-02e84b9d3a94/2.webp?v=1",
+            "name": "2.webp",
+            "altText": "Optimizing Supply Chain Efficiency"
+          }
+        },
+        {
+          "_id": "BzIWrXuszi",
+          "li-branding": {
+            "html": "Branding",
+            "value": [
+              {
+                "_key": "Yctyv6NEb70f",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "q5GwQcsZDQDZ",
+                    "text": "Branding",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "li-marketing": {
+            "html": "Marketing",
+            "value": [
+              {
+                "_key": "Im81YmCdF9Ok",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "zRWOJFTU1egi",
+                    "text": "Marketing",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "li-development": {
+            "html": "Development",
+            "value": [
+              {
+                "_key": "gcIrAogYcw3g",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "WHlIT999oHti",
+                    "text": "Development",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "a-learn-more-about-money-href": "/portfolio/portfolio-03/",
+          "a-money-laundering-compliance-scanner": {
+            "href": "/portfolio/portfolio-03/",
+            "label": "Enhancing Workplace Safety Protocols"
+          },
+          "img-money-laundering-compliance-scanner": {
+            "id": "4e78d298-7130-44e7-94bf-8605b72a63f2",
+            "url": "https://cdn.bettercms.ai/media/4e78d298-7130-44e7-94bf-8605b72a63f2/3.webp?v=1",
+            "name": "3.webp",
+            "altText": "Enhancing Workplace Safety Protocols"
+          }
+        },
+        {
+          "_id": "hweMrVYNbN",
+          "li-branding": {
+            "html": "Branding",
+            "value": [
+              {
+                "_key": "XsPF2JcBhJcc",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "zHCrDLxTJblD",
+                    "text": "Branding",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "li-marketing": {
+            "html": "Marketing",
+            "value": [
+              {
+                "_key": "gvCTIkRRh7Rj",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "GVtToUF0yawj",
+                    "text": "Marketing",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "li-development": {
+            "html": "Development",
+            "value": [
+              {
+                "_key": "I4aP6vOCgZ9s",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "HAdUh1Y69Ncb",
+                    "text": "Development",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "a-learn-more-about-money-href": "/portfolio/portfolio-04/",
+          "a-money-laundering-compliance-scanner": {
+            "href": "/portfolio/portfolio-04/",
+            "label": "Streamlining Financial Reporting"
+          },
+          "img-money-laundering-compliance-scanner": {
+            "id": "ddf0d732-0d07-4b66-982b-f313ad73f780",
+            "url": "https://cdn.bettercms.ai/media/ddf0d732-0d07-4b66-982b-f313ad73f780/4.webp?v=1",
+            "name": "4.webp",
+            "altText": "Streamlining Financial Reporting"
+          }
+        }
+      ]
+    }
+  }
+}

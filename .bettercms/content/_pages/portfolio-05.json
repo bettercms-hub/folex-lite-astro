@@ -1,0 +1,34 @@
+{
+  "id": "31be1b27-cc32-4b16-8796-54744cdf8201",
+  "slug": "portfolio-05",
+  "title": "Folex - Creative Agency & Personal Portfolio Business Theme",
+  "blocks": [
+    {
+      "id": "l_K3r2OG9sE4ebeuAPbFF",
+      "type": "component",
+      "label": "Sec1",
+      "props": {
+        "bind": "sec1",
+        "componentId": "999269d7-e79e-45d5-83f2-13a37c4cd3fd"
+      }
+    },
+    {
+      "id": "p9bW_lrgC56luUJ2JCGS7",
+      "type": "component",
+      "label": "Amelioration",
+      "props": {
+        "bind": "amelioration",
+        "componentId": "6adfa572-6c52-43d3-a6f4-dfac0f6b164c"
+      }
+    },
+    {
+      "id": "J9IoSDzlH7w706zEgTNFD",
+      "type": "component",
+      "label": "Fixed",
+      "props": {
+        "bind": "fixed",
+        "componentId": "e2fc1c10-6b02-432d-ba0b-0fc746bbad43"
+      }
+    }
+  ]
+}

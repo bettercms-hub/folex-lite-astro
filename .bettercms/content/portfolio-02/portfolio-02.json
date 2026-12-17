@@ -1,0 +1,666 @@
+{
+  "id": "a1b46dea-5b94-45bf-8130-9045d7e9fcba",
+  "model": "portfolio-02",
+  "slug": "portfolio-02",
+  "locale": null,
+  "data": {
+    "nav-span-fr": "fr",
+    "sec1-a-home": {
+      "href": "/fr/",
+      "label": "Home"
+    },
+    "nav-a-propos": "propos",
+    "nav-a-accueil": "Accueil",
+    "nav-a-english": "english",
+    "nav-icon-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJ3LTQiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxwYXRoIGQ9Ik0xLjI4OTA2IDMuNzU4MjdIMTAuNzcyM002LjAzMDY3IDIuMTc3NzNWMy43NTgyN004LjY2NDkgMTQuODIyTDExLjgyNiA3LjQ0NjE5TDE0Ljk4NyAxNC44MjJNOS42MzYyNyAxMi43MTQ2SDE0LjAxNTdNOC45NzExMyAzLjc1ODI3QzguOTcxMTMgMy43NTgyNyA4LjE3MDk4IDYuODUzNDkgNi4yNjExNyA5LjE5MTM2QzQuMzUxMzUgMTEuNTI5MiAyLjM0Mjc1IDEyLjcxNDYgMi4zNDI3NSAxMi43MTQ2IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuMDUzNjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPgogIDxwYXRoIGQ9Ik04LjEzNjY0IDExLjEzMzdDOC4xMzY2NCAxMS4xMzM3IDYuOTg0MTYgMTAuMjQ0NiA1Ljc2NTgzIDguNjY0MUM0LjU0NzUgNy4wODM1NiAzLjkyMTg4IDUuODY1MjMgMy45MjE4OCA1Ljg2NTIzIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuMDUzNjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "nav-span-blog": "Blog",
+    "nav-span-pages": "Pages",
+    "modal-icon-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzFyZW1dIHctWzFyZW1dIGhvdmVyOnRleHQtYWNjZW50IiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzEyOTlfMTEzMDIpIj4KPHJlY3Qgd2lkdGg9IjI1IiBoZWlnaHQ9IjI1IiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfMTI5OV8xMTMwMikiIGZpbGwtb3BhY2l0eT0iMC4wMiI+PC9yZWN0Pgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTAuNSAxMi41NjdDMC41IDE4LjUzMyA0LjgzMyAyMy40OTQgMTAuNSAyNC41VjE1LjgzM0g3LjVWMTIuNUgxMC41VjkuODMzQzEwLjUgNi44MzMgMTIuNDMzIDUuMTY3IDE1LjE2NyA1LjE2N0MxNi4wMzMgNS4xNjcgMTYuOTY3IDUuMyAxNy44MzMgNS40MzNWOC41SDE2LjNDMTQuODMzIDguNSAxNC41IDkuMjMzIDE0LjUgMTAuMTY3VjEyLjVIMTcuN0wxNy4xNjcgMTUuODMzSDE0LjVWMjQuNUMyMC4xNjcgMjMuNDk0IDI0LjUgMTguNTM0IDI0LjUgMTIuNTY3QzI0LjUgNS45MyAxOS4xIDAuNSAxMi41IDAuNUM1LjkgMC41IDAuNSA1LjkzIDAuNSAxMi41NjdaIiBmaWxsPSIjRjlGQkZGIj48L3BhdGg+CjwvZz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8xMjk5XzExMzAyIiB4MT0iMTIuNSIgeTE9IjAiIHgyPSIxMi41IiB5Mj0iMjUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiPjwvc3RvcD4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSJ3aGl0ZSIgc3RvcC1vcGFjaXR5PSIwIj48L3N0b3A+CjwvbGluZWFyR3JhZGllbnQ+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMTI5OV8xMTMwMiI+CjxyZWN0IHdpZHRoPSIyNSIgaGVpZ2h0PSIyNSIgZmlsbD0id2hpdGUiPjwvcmVjdD4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "nav-a-commencer": "Commencer",
+    "nav-icon-icon-2": {
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBjbGFzcz0idGV4dC1kYXJrIiB3aWR0aD0iMjRweCIgaGVpZ2h0PSIyNHB4IiB2aWV3Qm94PSIwIDAgMjQgMjQiIHZlcnNpb249IjEuMSIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgZmlsbD0iY3VycmVudENvbG9yIj48ZyBpZD0iU1ZHUmVwb19iZ0NhcnJpZXIiIHN0cm9rZS13aWR0aD0iMCI+PC9nPjxnIGlkPSJTVkdSZXBvX3RyYWNlckNhcnJpZXIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9nPjxnIGlkPSJTVkdSZXBvX2ljb25DYXJyaWVyIj48c3R5bGUgdHlwZT0idGV4dC9jc3MiPgogICAgICAgICAgICAuc3QwIHsKICAgICAgICAgICAgICBvcGFjaXR5OiAwLjI7CiAgICAgICAgICAgICAgZmlsbDogbm9uZTsKICAgICAgICAgICAgICBzdHJva2Utd2lkdGg6IDVlLTI7CiAgICAgICAgICAgICAgc3Ryb2tlLW1pdGVybGltaXQ6IDEwOwogICAgICAgICAgICB9CiAgICAgICAgICA8L3N0eWxlPjxnIGlkPSJncmlkX3N5c3RlbSI+PC9nPjxnIGlkPSJfaWNvbnMiPjxwYXRoIGQ9Ik01LjMsMTguN0M1LjUsMTguOSw1LjcsMTksNiwxOXMwLjUtMC4xLDAuNy0wLjNsNS4zLTUuM2w1LjMsNS4zYzAuMiwwLjIsMC41LDAuMywwLjcsMC4zczAuNS0wLjEsMC43LTAuMyBjMC40LTAuNCwwLjQtMSwwLTEuNEwxMy40LDEybDUuMy01LjNjMC40LTAuNCwwLjQtMSwwLTEuNHMtMS0wLjQtMS40LDBMMTIsMTAuNkw2LjcsNS4zYy0wLjQtMC40LTEtMC40LTEuNCwwcy0wLjQsMSwwLDEuNCBsNS4zLDUuM2wtNS4zLDUuM0M0LjksMTcuNyw0LjksMTguMyw1LjMsMTguN3oiPjwvcGF0aD48L2c+PC9nPjwvc3ZnPg==",
+      "altText": ""
+    },
+    "footer-icon-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzEuMzc1cmVtXSB3LVsxLjM3NXJlbV0gaG92ZXI6c2NhbGUtMTEwIiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzEyOTlfMTEzMDIpIj4KPHJlY3Qgd2lkdGg9IjI1IiBoZWlnaHQ9IjI1IiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfMTI5OV8xMTMwMikiIGZpbGwtb3BhY2l0eT0iMC4wMiI+PC9yZWN0Pgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTAuNSAxMi41NjdDMC41IDE4LjUzMyA0LjgzMyAyMy40OTQgMTAuNSAyNC41VjE1LjgzM0g3LjVWMTIuNUgxMC41VjkuODMzQzEwLjUgNi44MzMgMTIuNDMzIDUuMTY3IDE1LjE2NyA1LjE2N0MxNi4wMzMgNS4xNjcgMTYuOTY3IDUuMyAxNy44MzMgNS40MzNWOC41SDE2LjNDMTQuODMzIDguNSAxNC41IDkuMjMzIDE0LjUgMTAuMTY3VjEyLjVIMTcuN0wxNy4xNjcgMTUuODMzSDE0LjVWMjQuNUMyMC4xNjcgMjMuNDk0IDI0LjUgMTguNTM0IDI0LjUgMTIuNTY3QzI0LjUgNS45MyAxOS4xIDAuNSAxMi41IDAuNUM1LjkgMC41IDAuNSA1LjkzIDAuNSAxMi41NjdaIiBmaWxsPSIjRjlGQkZGIj48L3BhdGg+CjwvZz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8xMjk5XzExMzAyIiB4MT0iMTIuNSIgeTE9IjAiIHgyPSIxMi41IiB5Mj0iMjUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiPjwvc3RvcD4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSJ3aGl0ZSIgc3RvcC1vcGFjaXR5PSIwIj48L3N0b3A+CjwvbGluZWFyR3JhZGllbnQ+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMTI5OV8xMTMwMiI+CjxyZWN0IHdpZHRoPSIyNSIgaGVpZ2h0PSIyNSIgZmlsbD0id2hpdGUiPjwvcmVjdD4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "nav-group-grille": {
+      "repeatable": [
+        {
+          "_id": "4solM9Hp93",
+          "a-grille": "Grille",
+          "a-grille-href": "https://folex-astro.pages.dev/services/"
+        },
+        {
+          "_id": "jDTgY6CAL-",
+          "a-grille": "Deux colonnes",
+          "a-grille-href": "https://folex-astro.pages.dev/services/two-column/"
+        },
+        {
+          "_id": "-SJ0_jJ8BK",
+          "a-grille": "Accordion",
+          "a-grille-href": "https://folex-astro.pages.dev/services/accordion/"
+        },
+        {
+          "_id": "WwGk3qQRsT",
+          "a-grille": "Simple",
+          "a-grille-href": "https://folex-astro.pages.dev/services/branding-design/"
+        }
+      ]
+    },
+    "modal-icon-icon-2": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzFyZW1dIHctWzFyZW1dIGhvdmVyOnRleHQtYWNjZW50IiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8Zz4KICAgIDxwYXRoIGQ9Ik0xOS42ODc1IDEuMTcxODhIMjMuNTIxNEwxNS4xNDY0IDEwLjc2ODNMMjUgMjMuODI5SDE3LjI4NTdMMTEuMjM5MyAxNS45MDk0TDQuMzI4NTcgMjMuODI5SDAuNDkxMDcxTDkuNDQ4MjEgMTMuNTYxMkwwIDEuMTczNjZINy45MTA3MUwxMy4zNjc5IDguNDExMTZMMTkuNjg3NSAxLjE3MTg4Wk0xOC4zMzkzIDIxLjUyOUgyMC40NjQzTDYuNzUgMy4zNTIyM0g0LjQ3MTQzTDE4LjMzOTMgMjEuNTI5WiIgZmlsbD0iI2ZmZiI+PC9wYXRoPgogIDwvZz4KPC9zdmc+",
+      "altText": ""
+    },
+    "modal-icon-icon-3": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzFyZW1dIHctWzFyZW1dIGhvdmVyOnRleHQtYWNjZW50IiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCBkPSJNMTMuNTY4MiAyLjA4MDA4QzE0Ljc0IDIuMDgzMiAxNS4zMzQ4IDIuMDg5NDUgMTUuODQ4NCAyLjEwNDA0TDE2LjA1MDUgMi4xMTEzM0MxNi4yODM4IDIuMTE5NjYgMTYuNTE0IDIuMTMwMDggMTYuNzkyMSAyLjE0MjU4QzE3LjkwMDUgMi4xOTQ2NiAxOC42NTY3IDIuMzY5NjYgMTkuMzIwMyAyLjYyNjk1QzIwLjAwNzggMi44OTE1NCAyMC41ODY5IDMuMjQ5ODcgMjEuMTY2MSAzLjgyNzk5QzIxLjY5NiA0LjM0ODU1IDIyLjEwNTkgNC45Nzg0OSAyMi4zNjcxIDUuNjczODNDMjIuNjI0NCA2LjMzNzM3IDIyLjc5OTQgNy4wOTM2MiAyMi44NTE1IDguMjAyOTlDMjIuODY0IDguNDgwMDggMjIuODc0NCA4LjcxMDI5IDIyLjg4MjggOC45NDQ2NkwyMi44ODkgOS4xNDY3NEMyMi45MDQ2IDkuNjU5MjQgMjIuOTEwOSAxMC4yNTQgMjIuOTEzIDExLjQyNTlMMjIuOTE0IDEyLjIwM1YxMy41Njc2QzIyLjkxNjUgMTQuMzI3NCAyMi45MDg2IDE1LjA4NzIgMjIuODkgMTUuODQ2N0wyMi44ODM4IDE2LjA0ODhDMjIuODc1NSAxNi4yODMyIDIyLjg2NSAxNi41MTM0IDIyLjg1MjUgMTYuNzkwNUMyMi44MDA1IDE3Ljg5OTkgMjIuNjIzNCAxOC42NTUxIDIyLjM2NzEgMTkuMzE5N0MyMi4xMDU5IDIwLjAxNSAyMS42OTYgMjAuNjQ0OSAyMS4xNjYxIDIxLjE2NTVDMjAuNjQ1NSAyMS42OTU0IDIwLjAxNTYgMjIuMTA1MyAxOS4zMjAzIDIyLjM2NjVDMTguNjU2NyAyMi42MjM4IDE3LjkwMDUgMjIuNzk4OCAxNi43OTIxIDIyLjg1MDlMMTYuMDUwNSAyMi44ODIyTDE1Ljg0ODQgMjIuODg4NEMxNS4zMzQ4IDIyLjkwMyAxNC43NCAyMi45MTAzIDEzLjU2ODIgMjIuOTEyNEwxMi43OTExIDIyLjkxMzRIMTEuNDI3NUMxMC42Njc0IDIyLjkxNjEgOS45MDcyNiAyMi45MDgxIDkuMTQ3MzQgMjIuODg5NUw4Ljk0NTI1IDIyLjg4MzJDOC42OTc5NyAyMi44NzM4IDguNDUwNzUgMjIuODYzMSA4LjIwMzU5IDIyLjg1MDlDNy4wOTUyNSAyMi43OTg4IDYuMzM5IDIyLjYyMzggNS42NzQ0MiAyMi4zNjY1QzQuOTc5NDUgMjIuMTA1MSA0LjM0OTg4IDIxLjY5NTMgMy44Mjk2MyAyMS4xNjU1QzMuMjk5MzYgMjAuNjQ1IDIuODg5MTIgMjAuMDE1MSAyLjYyNzU1IDE5LjMxOTdDMi4zNzAyNSAxOC42NTYxIDIuMTk1MjUgMTcuODk5OSAyLjE0MzE3IDE2Ljc5MDVMMi4xMTE5MiAxNi4wNDg4TDIuMTA2NzEgMTUuODQ2N0MyLjA4NzUxIDE1LjA4NzIgMi4wNzg4MyAxNC4zMjc0IDIuMDgwNjcgMTMuNTY3NlYxMS40MjU5QzIuMDc3NzkgMTAuNjY2MSAyLjA4NTQzIDkuOTA2MzIgMi4xMDM1OSA5LjE0Njc0TDIuMTEwODggOC45NDQ2NkMyLjExOTIxIDguNzEwMjkgMi4xMjk2MyA4LjQ4MDA4IDIuMTQyMTMgOC4yMDI5OUMyLjE5NDIxIDcuMDkzNjIgMi4zNjkyMSA2LjMzODQxIDIuNjI2NSA1LjY3MzgzQzIuODg4NjkgNC45NzgyIDMuMjk5NjUgNC4zNDgyNCAzLjgzMDY3IDMuODI3OTlDNC4zNTA2MiAzLjI5ODM2IDQuOTc5ODIgMi44ODg0OSA1LjY3NDQyIDIuNjI2OTVDNi4zMzkgMi4zNjk2NiA3LjA5NDIxIDIuMTk0NjYgOC4yMDM1OSAyLjE0MjU4QzguNDgwNjcgMi4xMzAwOCA4LjcxMTkyIDIuMTE5NjYgOC45NDUyNSAyLjExMTMzTDkuMTQ3MzQgMi4xMDUwOEM5LjkwNjkxIDIuMDg2NTcgMTAuNjY2NyAyLjA3ODU4IDExLjQyNjUgMi4wODExMkwxMy41NjgyIDIuMDgwMDhaTTEyLjQ5NzMgNy4yODg0MUMxMS4xMTYgNy4yODg0MSA5Ljc5MTI0IDcuODM3MTQgOC44MTQ0OSA4LjgxMzlDNy44Mzc3NCA5Ljc5MDY1IDcuMjg5IDExLjExNTQgNy4yODkgMTIuNDk2N0M3LjI4OSAxMy44NzgxIDcuODM3NzQgMTUuMjAyOCA4LjgxNDQ5IDE2LjE3OTZDOS43OTEyNCAxNy4xNTYzIDExLjExNiAxNy43MDUxIDEyLjQ5NzMgMTcuNzA1MUMxMy44Nzg3IDE3LjcwNTEgMTUuMjAzNCAxNy4xNTYzIDE2LjE4MDIgMTYuMTc5NkMxNy4xNTY5IDE1LjIwMjggMTcuNzA1NyAxMy44NzgxIDE3LjcwNTcgMTIuNDk2N0MxNy43MDU3IDExLjExNTQgMTcuMTU2OSA5Ljc5MDY1IDE2LjE4MDIgOC44MTM5QzE1LjIwMzQgNy44MzcxNCAxMy44Nzg3IDcuMjg4NDEgMTIuNDk3MyA3LjI4ODQxWk0xMi40OTczIDkuMzcxNzRDMTIuOTA3NyA5LjM3MTY4IDEzLjMxNDEgOS40NTI0NCAxMy42OTMzIDkuNjA5NDJDMTQuMDcyNCA5Ljc2NjQgMTQuNDE3IDkuOTk2NTMgMTQuNzA3MiAxMC4yODY3QzE0Ljk5NzQgMTAuNTc2OCAxNS4yMjc3IDEwLjkyMTMgMTUuMzg0OCAxMS4zMDA0QzE1LjU0MTkgMTEuNjc5NSAxNS42MjI4IDEyLjA4NTggMTUuNjIyOSAxMi40OTYyQzE1LjYyMjkgMTIuOTA2NiAxNS41NDIyIDEzLjMxMyAxNS4zODUyIDEzLjY5MjFDMTUuMjI4MiAxNC4wNzEzIDE0Ljk5ODEgMTQuNDE1OSAxNC43MDc5IDE0LjcwNjFDMTQuNDE3OCAxNC45OTYzIDE0LjA3MzMgMTUuMjI2NiAxMy42OTQyIDE1LjM4MzdDMTMuMzE1MSAxNS41NDA4IDEyLjkwODggMTUuNjIxNyAxMi40OTg0IDE1LjYyMTdDMTEuNjY5NiAxNS42MjE3IDEwLjg3NDcgMTUuMjkyNSAxMC4yODg3IDE0LjcwNjVDOS43MDI2MiAxNC4xMjA0IDkuMzczMzggMTMuMzI1NSA5LjM3MzM4IDEyLjQ5NjdDOS4zNzMzOCAxMS42Njc5IDkuNzAyNjIgMTAuODczMSAxMC4yODg3IDEwLjI4N0MxMC44NzQ3IDkuNzAwOTggMTEuNjY5NiA5LjM3MTc0IDEyLjQ5ODQgOS4zNzE3NE0xNy45NjcxIDUuNzI1OTFDMTcuNjIxOCA1LjcyNTkxIDE3LjI5MDYgNS44NjMwOSAxNy4wNDY0IDYuMTA3MjhDMTYuODAyMiA2LjM1MTQ3IDE2LjY2NSA2LjY4MjY2IDE2LjY2NSA3LjAyNzk5QzE2LjY2NSA3LjM3MzMzIDE2LjgwMjIgNy43MDQ1MiAxNy4wNDY0IDcuOTQ4NzFDMTcuMjkwNiA4LjE5Mjg5IDE3LjYyMTggOC4zMzAwOCAxNy45NjcxIDguMzMwMDhDMTguMzEyNSA4LjMzMDA4IDE4LjY0MzcgOC4xOTI4OSAxOC44ODc4IDcuOTQ4NzFDMTkuMTMyIDcuNzA0NTIgMTkuMjY5MiA3LjM3MzMzIDE5LjI2OTIgNy4wMjc5OUMxOS4yNjkyIDYuNjgyNjYgMTkuMTMyIDYuMzUxNDcgMTguODg3OCA2LjEwNzI4QzE4LjY0MzcgNS44NjMwOSAxOC4zMTI1IDUuNzI1OTEgMTcuOTY3MSA1LjcyNTkxWiIgZmlsbD0iI2ZmZiI+PC9wYXRoPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "modal-icon-icon-4": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzFyZW1dIHctWzFyZW1dIGhvdmVyOnRleHQtYWNjZW50IiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI1IiBoZWlnaHQ9IjI1IiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfMTI5OV8xMTMwMCkiIGZpbGwtb3BhY2l0eT0iMC4wMiI+PC9yZWN0Pgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTEuNSAzLjMzOEMxLjUgMi44NTA1MyAxLjY5MzY1IDIuMzgzMDMgMi4wMzgzNCAyLjAzODM0QzIuMzgzMDMgMS42OTM2NSAyLjg1MDUzIDEuNSAzLjMzOCAxLjVIMjEuNjZDMjEuOTAxNiAxLjQ5OTYxIDIyLjE0MDkgMS41NDY4NyAyMi4zNjQxIDEuNjM5MDdDMjIuNTg3NCAxLjczMTI3IDIyLjc5MDMgMS44NjY2MSAyMi45NjEyIDIuMDM3MzRDMjMuMTMyMiAyLjIwODA3IDIzLjI2NzcgMi40MTA4MyAyMy4zNjAyIDIuNjM0MDFDMjMuNDUyNiAyLjg1NzIgMjMuNTAwMSAzLjA5NjQzIDIzLjUgMy4zMzhWMjEuNjZDMjMuNTAwMyAyMS45MDE2IDIzLjQ1MjkgMjIuMTQwOSAyMy4zNjA2IDIyLjM2NDJDMjMuMjY4MyAyMi41ODc1IDIzLjEzMjggMjIuNzkwNCAyMi45NjIgMjIuOTYxM0MyMi43OTEyIDIzLjEzMjIgMjIuNTg4NCAyMy4yNjc4IDIyLjM2NTEgMjMuMzYwMkMyMi4xNDE5IDIzLjQ1MjYgMjEuOTAyNiAyMy41MDAxIDIxLjY2MSAyMy41SDMuMzM4QzMuMDk2NTUgMjMuNSAyLjg1NzQ2IDIzLjQ1MjQgMi42MzQ0IDIzLjM2QzIuNDExMzQgMjMuMjY3NiAyLjIwODY3IDIzLjEzMjEgMi4wMzc5OCAyMi45NjEzQzEuODY3MyAyMi43OTA1IDEuNzMxOTMgMjIuNTg3OCAxLjYzOTYyIDIyLjM2NDdDMS41NDczMSAyMi4xNDE2IDEuNDk5ODcgMjEuOTAyNSAxLjUgMjEuNjYxVjMuMzM4Wk0xMC4yMDggOS44ODhIMTMuMTg3VjExLjM4NEMxMy42MTcgMTAuNTI0IDE0LjcxNyA5Ljc1IDE2LjM3IDkuNzVDMTkuNTM5IDkuNzUgMjAuMjkgMTEuNDYzIDIwLjI5IDE0LjYwNlYyMC40MjhIMTcuMDgzVjE1LjMyMkMxNy4wODMgMTMuNTMyIDE2LjY1MyAxMi41MjIgMTUuNTYxIDEyLjUyMkMxNC4wNDYgMTIuNTIyIDEzLjQxNiAxMy42MTEgMTMuNDE2IDE1LjMyMlYyMC40MjhIMTAuMjA4VjkuODg4Wk00LjcwOCAyMC4yOTFINy45MTZWOS43NUg0LjcwOFYyMC4yOVYyMC4yOTFaTTguMzc1IDYuMzEyQzguMzgxMDUgNi41ODY2NyA4LjMzMjE3IDYuODU5NzkgOC4yMzEyNCA3LjExNTMyQzguMTMwMzEgNy4zNzA4NCA3Ljk3OTM1IDcuNjAzNjQgNy43ODcyMyA3LjgwMDAzQzcuNTk1MTEgNy45OTY0MyA3LjM2NTcgOC4xNTI0OCA3LjExMjQ2IDguMjU5MDFDNi44NTkyMSA4LjM2NTU0IDYuNTg3MjQgOC40MjA0MiA2LjMxMjUgOC40MjA0MkM2LjAzNzc2IDguNDIwNDIgNS43NjU3OSA4LjM2NTU0IDUuNTEyNTUgOC4yNTkwMUM1LjI1OTMgOC4xNTI0OCA1LjAyOTg5IDcuOTk2NDMgNC44Mzc3NyA3LjgwMDAzQzQuNjQ1NjUgNy42MDM2NCA0LjQ5NDY5IDcuMzcwODQgNC4zOTM3NiA3LjExNTMyQzQuMjkyODMgNi44NTk3OSA0LjI0Mzk1IDYuNTg2NjcgNC4yNSA2LjMxMkM0LjI2MTg3IDUuNzcyODYgNC40ODQzOSA1LjI1OTc5IDQuODY5ODkgNC44ODI2OUM1LjI1NTM5IDQuNTA1NTggNS43NzMyMiA0LjI5NDQyIDYuMzEyNSA0LjI5NDQyQzYuODUxNzggNC4yOTQ0MiA3LjM2OTYxIDQuNTA1NTggNy43NTUxMiA0Ljg4MjY5QzguMTQwNjIgNS4yNTk3OSA4LjM2MzEzIDUuNzcyODYgOC4zNzUgNi4zMTJWNi4zMTJaIiBmaWxsPSIjRjlGQkZGIj48L3BhdGg+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MF9saW5lYXJfMTI5OV8xMTMwMCIgeDE9IjEyLjUiIHkxPSIwIiB4Mj0iMTIuNSIgeTI9IjI1IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IndoaXRlIj48L3N0b3A+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0id2hpdGUiIHN0b3Atb3BhY2l0eT0iMCI+PC9zdG9wPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjwvc3ZnPg==",
+      "altText": ""
+    },
+    "nav-a-propos-href": "https://folex-astro.pages.dev/about/",
+    "nav-span-services": "Services",
+    "footer-icon-icon-2": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzEuMzc1cmVtXSB3LVsxLjM3NXJlbV0gaG92ZXI6c2NhbGUtMTEwIiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8Zz4KICAgIDxwYXRoIGQ9Ik0xOS42ODc1IDEuMTcxODhIMjMuNTIxNEwxNS4xNDY0IDEwLjc2ODNMMjUgMjMuODI5SDE3LjI4NTdMMTEuMjM5MyAxNS45MDk0TDQuMzI4NTcgMjMuODI5SDAuNDkxMDcxTDkuNDQ4MjEgMTMuNTYxMkwwIDEuMTczNjZINy45MTA3MUwxMy4zNjc5IDguNDExMTZMMTkuNjg3NSAxLjE3MTg4Wk0xOC4zMzkzIDIxLjUyOUgyMC40NjQzTDYuNzUgMy4zNTIyM0g0LjQ3MTQzTDE4LjMzOTMgMjEuNTI5WiIgZmlsbD0iI2ZmZiI+PC9wYXRoPgogIDwvZz4KPC9zdmc+",
+      "altText": ""
+    },
+    "footer-icon-icon-3": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzEuMzc1cmVtXSB3LVsxLjM3NXJlbV0gaG92ZXI6c2NhbGUtMTEwIiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCBkPSJNMTMuNTY4MiAyLjA4MDA4QzE0Ljc0IDIuMDgzMiAxNS4zMzQ4IDIuMDg5NDUgMTUuODQ4NCAyLjEwNDA0TDE2LjA1MDUgMi4xMTEzM0MxNi4yODM4IDIuMTE5NjYgMTYuNTE0IDIuMTMwMDggMTYuNzkyMSAyLjE0MjU4QzE3LjkwMDUgMi4xOTQ2NiAxOC42NTY3IDIuMzY5NjYgMTkuMzIwMyAyLjYyNjk1QzIwLjAwNzggMi44OTE1NCAyMC41ODY5IDMuMjQ5ODcgMjEuMTY2MSAzLjgyNzk5QzIxLjY5NiA0LjM0ODU1IDIyLjEwNTkgNC45Nzg0OSAyMi4zNjcxIDUuNjczODNDMjIuNjI0NCA2LjMzNzM3IDIyLjc5OTQgNy4wOTM2MiAyMi44NTE1IDguMjAyOTlDMjIuODY0IDguNDgwMDggMjIuODc0NCA4LjcxMDI5IDIyLjg4MjggOC45NDQ2NkwyMi44ODkgOS4xNDY3NEMyMi45MDQ2IDkuNjU5MjQgMjIuOTEwOSAxMC4yNTQgMjIuOTEzIDExLjQyNTlMMjIuOTE0IDEyLjIwM1YxMy41Njc2QzIyLjkxNjUgMTQuMzI3NCAyMi45MDg2IDE1LjA4NzIgMjIuODkgMTUuODQ2N0wyMi44ODM4IDE2LjA0ODhDMjIuODc1NSAxNi4yODMyIDIyLjg2NSAxNi41MTM0IDIyLjg1MjUgMTYuNzkwNUMyMi44MDA1IDE3Ljg5OTkgMjIuNjIzNCAxOC42NTUxIDIyLjM2NzEgMTkuMzE5N0MyMi4xMDU5IDIwLjAxNSAyMS42OTYgMjAuNjQ0OSAyMS4xNjYxIDIxLjE2NTVDMjAuNjQ1NSAyMS42OTU0IDIwLjAxNTYgMjIuMTA1MyAxOS4zMjAzIDIyLjM2NjVDMTguNjU2NyAyMi42MjM4IDE3LjkwMDUgMjIuNzk4OCAxNi43OTIxIDIyLjg1MDlMMTYuMDUwNSAyMi44ODIyTDE1Ljg0ODQgMjIuODg4NEMxNS4zMzQ4IDIyLjkwMyAxNC43NCAyMi45MTAzIDEzLjU2ODIgMjIuOTEyNEwxMi43OTExIDIyLjkxMzRIMTEuNDI3NUMxMC42Njc0IDIyLjkxNjEgOS45MDcyNiAyMi45MDgxIDkuMTQ3MzQgMjIuODg5NUw4Ljk0NTI1IDIyLjg4MzJDOC42OTc5NyAyMi44NzM4IDguNDUwNzUgMjIuODYzMSA4LjIwMzU5IDIyLjg1MDlDNy4wOTUyNSAyMi43OTg4IDYuMzM5IDIyLjYyMzggNS42NzQ0MiAyMi4zNjY1QzQuOTc5NDUgMjIuMTA1MSA0LjM0OTg4IDIxLjY5NTMgMy44Mjk2MyAyMS4xNjU1QzMuMjk5MzYgMjAuNjQ1IDIuODg5MTIgMjAuMDE1MSAyLjYyNzU1IDE5LjMxOTdDMi4zNzAyNSAxOC42NTYxIDIuMTk1MjUgMTcuODk5OSAyLjE0MzE3IDE2Ljc5MDVMMi4xMTE5MiAxNi4wNDg4TDIuMTA2NzEgMTUuODQ2N0MyLjA4NzUxIDE1LjA4NzIgMi4wNzg4MyAxNC4zMjc0IDIuMDgwNjcgMTMuNTY3NlYxMS40MjU5QzIuMDc3NzkgMTAuNjY2MSAyLjA4NTQzIDkuOTA2MzIgMi4xMDM1OSA5LjE0Njc0TDIuMTEwODggOC45NDQ2NkMyLjExOTIxIDguNzEwMjkgMi4xMjk2MyA4LjQ4MDA4IDIuMTQyMTMgOC4yMDI5OUMyLjE5NDIxIDcuMDkzNjIgMi4zNjkyMSA2LjMzODQxIDIuNjI2NSA1LjY3MzgzQzIuODg4NjkgNC45NzgyIDMuMjk5NjUgNC4zNDgyNCAzLjgzMDY3IDMuODI3OTlDNC4zNTA2MiAzLjI5ODM2IDQuOTc5ODIgMi44ODg0OSA1LjY3NDQyIDIuNjI2OTVDNi4zMzkgMi4zNjk2NiA3LjA5NDIxIDIuMTk0NjYgOC4yMDM1OSAyLjE0MjU4QzguNDgwNjcgMi4xMzAwOCA4LjcxMTkyIDIuMTE5NjYgOC45NDUyNSAyLjExMTMzTDkuMTQ3MzQgMi4xMDUwOEM5LjkwNjkxIDIuMDg2NTcgMTAuNjY2NyAyLjA3ODU4IDExLjQyNjUgMi4wODExMkwxMy41NjgyIDIuMDgwMDhaTTEyLjQ5NzMgNy4yODg0MUMxMS4xMTYgNy4yODg0MSA5Ljc5MTI0IDcuODM3MTQgOC44MTQ0OSA4LjgxMzlDNy44Mzc3NCA5Ljc5MDY1IDcuMjg5IDExLjExNTQgNy4yODkgMTIuNDk2N0M3LjI4OSAxMy44NzgxIDcuODM3NzQgMTUuMjAyOCA4LjgxNDQ5IDE2LjE3OTZDOS43OTEyNCAxNy4xNTYzIDExLjExNiAxNy43MDUxIDEyLjQ5NzMgMTcuNzA1MUMxMy44Nzg3IDE3LjcwNTEgMTUuMjAzNCAxNy4xNTYzIDE2LjE4MDIgMTYuMTc5NkMxNy4xNTY5IDE1LjIwMjggMTcuNzA1NyAxMy44NzgxIDE3LjcwNTcgMTIuNDk2N0MxNy43MDU3IDExLjExNTQgMTcuMTU2OSA5Ljc5MDY1IDE2LjE4MDIgOC44MTM5QzE1LjIwMzQgNy44MzcxNCAxMy44Nzg3IDcuMjg4NDEgMTIuNDk3MyA3LjI4ODQxWk0xMi40OTczIDkuMzcxNzRDMTIuOTA3NyA5LjM3MTY4IDEzLjMxNDEgOS40NTI0NCAxMy42OTMzIDkuNjA5NDJDMTQuMDcyNCA5Ljc2NjQgMTQuNDE3IDkuOTk2NTMgMTQuNzA3MiAxMC4yODY3QzE0Ljk5NzQgMTAuNTc2OCAxNS4yMjc3IDEwLjkyMTMgMTUuMzg0OCAxMS4zMDA0QzE1LjU0MTkgMTEuNjc5NSAxNS42MjI4IDEyLjA4NTggMTUuNjIyOSAxMi40OTYyQzE1LjYyMjkgMTIuOTA2NiAxNS41NDIyIDEzLjMxMyAxNS4zODUyIDEzLjY5MjFDMTUuMjI4MiAxNC4wNzEzIDE0Ljk5ODEgMTQuNDE1OSAxNC43MDc5IDE0LjcwNjFDMTQuNDE3OCAxNC45OTYzIDE0LjA3MzMgMTUuMjI2NiAxMy42OTQyIDE1LjM4MzdDMTMuMzE1MSAxNS41NDA4IDEyLjkwODggMTUuNjIxNyAxMi40OTg0IDE1LjYyMTdDMTEuNjY5NiAxNS42MjE3IDEwLjg3NDcgMTUuMjkyNSAxMC4yODg3IDE0LjcwNjVDOS43MDI2MiAxNC4xMjA0IDkuMzczMzggMTMuMzI1NSA5LjM3MzM4IDEyLjQ5NjdDOS4zNzMzOCAxMS42Njc5IDkuNzAyNjIgMTAuODczMSAxMC4yODg3IDEwLjI4N0MxMC44NzQ3IDkuNzAwOTggMTEuNjY5NiA5LjM3MTc0IDEyLjQ5ODQgOS4zNzE3NE0xNy45NjcxIDUuNzI1OTFDMTcuNjIxOCA1LjcyNTkxIDE3LjI5MDYgNS44NjMwOSAxNy4wNDY0IDYuMTA3MjhDMTYuODAyMiA2LjM1MTQ3IDE2LjY2NSA2LjY4MjY2IDE2LjY2NSA3LjAyNzk5QzE2LjY2NSA3LjM3MzMzIDE2LjgwMjIgNy43MDQ1MiAxNy4wNDY0IDcuOTQ4NzFDMTcuMjkwNiA4LjE5Mjg5IDE3LjYyMTggOC4zMzAwOCAxNy45NjcxIDguMzMwMDhDMTguMzEyNSA4LjMzMDA4IDE4LjY0MzcgOC4xOTI4OSAxOC44ODc4IDcuOTQ4NzFDMTkuMTMyIDcuNzA0NTIgMTkuMjY5MiA3LjM3MzMzIDE5LjI2OTIgNy4wMjc5OUMxOS4yNjkyIDYuNjgyNjYgMTkuMTMyIDYuMzUxNDcgMTguODg3OCA2LjEwNzI4QzE4LjY0MzcgNS44NjMwOSAxOC4zMTI1IDUuNzI1OTEgMTcuOTY3MSA1LjcyNTkxWiIgZmlsbD0iI2ZmZiI+PC9wYXRoPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "footer-icon-icon-4": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzEuMzc1cmVtXSB3LVsxLjM3NXJlbV0gaG92ZXI6c2NhbGUtMTEwIiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI1IiBoZWlnaHQ9IjI1IiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfMTI5OV8xMTMwMCkiIGZpbGwtb3BhY2l0eT0iMC4wMiI+PC9yZWN0Pgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTEuNSAzLjMzOEMxLjUgMi44NTA1MyAxLjY5MzY1IDIuMzgzMDMgMi4wMzgzNCAyLjAzODM0QzIuMzgzMDMgMS42OTM2NSAyLjg1MDUzIDEuNSAzLjMzOCAxLjVIMjEuNjZDMjEuOTAxNiAxLjQ5OTYxIDIyLjE0MDkgMS41NDY4NyAyMi4zNjQxIDEuNjM5MDdDMjIuNTg3NCAxLjczMTI3IDIyLjc5MDMgMS44NjY2MSAyMi45NjEyIDIuMDM3MzRDMjMuMTMyMiAyLjIwODA3IDIzLjI2NzcgMi40MTA4MyAyMy4zNjAyIDIuNjM0MDFDMjMuNDUyNiAyLjg1NzIgMjMuNTAwMSAzLjA5NjQzIDIzLjUgMy4zMzhWMjEuNjZDMjMuNTAwMyAyMS45MDE2IDIzLjQ1MjkgMjIuMTQwOSAyMy4zNjA2IDIyLjM2NDJDMjMuMjY4MyAyMi41ODc1IDIzLjEzMjggMjIuNzkwNCAyMi45NjIgMjIuOTYxM0MyMi43OTEyIDIzLjEzMjIgMjIuNTg4NCAyMy4yNjc4IDIyLjM2NTEgMjMuMzYwMkMyMi4xNDE5IDIzLjQ1MjYgMjEuOTAyNiAyMy41MDAxIDIxLjY2MSAyMy41SDMuMzM4QzMuMDk2NTUgMjMuNSAyLjg1NzQ2IDIzLjQ1MjQgMi42MzQ0IDIzLjM2QzIuNDExMzQgMjMuMjY3NiAyLjIwODY3IDIzLjEzMjEgMi4wMzc5OCAyMi45NjEzQzEuODY3MyAyMi43OTA1IDEuNzMxOTMgMjIuNTg3OCAxLjYzOTYyIDIyLjM2NDdDMS41NDczMSAyMi4xNDE2IDEuNDk5ODcgMjEuOTAyNSAxLjUgMjEuNjYxVjMuMzM4Wk0xMC4yMDggOS44ODhIMTMuMTg3VjExLjM4NEMxMy42MTcgMTAuNTI0IDE0LjcxNyA5Ljc1IDE2LjM3IDkuNzVDMTkuNTM5IDkuNzUgMjAuMjkgMTEuNDYzIDIwLjI5IDE0LjYwNlYyMC40MjhIMTcuMDgzVjE1LjMyMkMxNy4wODMgMTMuNTMyIDE2LjY1MyAxMi41MjIgMTUuNTYxIDEyLjUyMkMxNC4wNDYgMTIuNTIyIDEzLjQxNiAxMy42MTEgMTMuNDE2IDE1LjMyMlYyMC40MjhIMTAuMjA4VjkuODg4Wk00LjcwOCAyMC4yOTFINy45MTZWOS43NUg0LjcwOFYyMC4yOVYyMC4yOTFaTTguMzc1IDYuMzEyQzguMzgxMDUgNi41ODY2NyA4LjMzMjE3IDYuODU5NzkgOC4yMzEyNCA3LjExNTMyQzguMTMwMzEgNy4zNzA4NCA3Ljk3OTM1IDcuNjAzNjQgNy43ODcyMyA3LjgwMDAzQzcuNTk1MTEgNy45OTY0MyA3LjM2NTcgOC4xNTI0OCA3LjExMjQ2IDguMjU5MDFDNi44NTkyMSA4LjM2NTU0IDYuNTg3MjQgOC40MjA0MiA2LjMxMjUgOC40MjA0MkM2LjAzNzc2IDguNDIwNDIgNS43NjU3OSA4LjM2NTU0IDUuNTEyNTUgOC4yNTkwMUM1LjI1OTMgOC4xNTI0OCA1LjAyOTg5IDcuOTk2NDMgNC44Mzc3NyA3LjgwMDAzQzQuNjQ1NjUgNy42MDM2NCA0LjQ5NDY5IDcuMzcwODQgNC4zOTM3NiA3LjExNTMyQzQuMjkyODMgNi44NTk3OSA0LjI0Mzk1IDYuNTg2NjcgNC4yNSA2LjMxMkM0LjI2MTg3IDUuNzcyODYgNC40ODQzOSA1LjI1OTc5IDQuODY5ODkgNC44ODI2OUM1LjI1NTM5IDQuNTA1NTggNS43NzMyMiA0LjI5NDQyIDYuMzEyNSA0LjI5NDQyQzYuODUxNzggNC4yOTQ0MiA3LjM2OTYxIDQuNTA1NTggNy43NTUxMiA0Ljg4MjY5QzguMTQwNjIgNS4yNTk3OSA4LjM2MzEzIDUuNzcyODYgOC4zNzUgNi4zMTJWNi4zMTJaIiBmaWxsPSIjRjlGQkZGIj48L3BhdGg+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MF9saW5lYXJfMTI5OV8xMTMwMCIgeDE9IjEyLjUiIHkxPSIwIiB4Mj0iMTIuNSIgeTI9IjI1IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IndoaXRlIj48L3N0b3A+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0id2hpdGUiIHN0b3Atb3BhY2l0eT0iMCI+PC9zdG9wPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjwvc3ZnPg==",
+      "altText": ""
+    },
+    "modal-span-twitter": "twitter",
+    "nav-a-english-href": "/portfolio/portfolio-02/",
+    "nav-group-grille-2": {
+      "repeatable": [
+        {
+          "_id": "YmdJ3JJB3Q",
+          "a-grille": "Grille",
+          "a-grille-href": "https://folex-astro.pages.dev/blog/"
+        },
+        {
+          "_id": "H51sgC400F",
+          "a-grille": "Cr atif",
+          "a-grille-href": "https://folex-astro.pages.dev/blog/creative/"
+        },
+        {
+          "_id": "bDLSUKsCN3",
+          "a-grille": "Simple",
+          "a-grille-href": "https://folex-astro.pages.dev/blog/custom-blog-slug/"
+        }
+      ]
+    },
+    "nav-group-mosa-que": {
+      "repeatable": [
+        {
+          "_id": "cKCYVbFa1b",
+          "a-mosa-que": "Mosa que",
+          "a-mosa-que-href": "https://folex-astro.pages.dev/portfolio/"
+        },
+        {
+          "_id": "RrO9-ltDh8",
+          "a-mosa-que": "Galerie",
+          "a-mosa-que-href": "https://folex-astro.pages.dev/portfolio/gallery/"
+        },
+        {
+          "_id": "vLhHjuZday",
+          "a-mosa-que": "Diapositive",
+          "a-mosa-que-href": "https://folex-astro.pages.dev/portfolio/slider/"
+        },
+        {
+          "_id": "Mk0eDmY8Q6",
+          "a-mosa-que": "Largeur",
+          "a-mosa-que-href": "https://folex-astro.pages.dev/portfolio/full-width/"
+        },
+        {
+          "_id": "6Sq-dkJtjY",
+          "a-mosa-que": "Simple",
+          "a-mosa-que-href": "https://folex-astro.pages.dev/portfolio/custom-portfolio-slug/"
+        }
+      ]
+    },
+    "modal-div-offcanvas": "Offcanvas",
+    "modal-span-facebook": "facebook",
+    "modal-span-linkedin": "linkedin",
+    "sec1-span-portfolio": "Portfolio",
+    "fixed-a-download-now": {
+      "href": "https://getastrothemes.com/astro-themes/folex-lite/",
+      "label": "Download Now"
+    },
+    "modal-a-twitter-aria": "twitter",
+    "modal-a-twitter-href": "https://twitter.com",
+    "modal-span-instagram": "instagram",
+    "nav-a-l-mentsnouveau": {
+      "html": "<p>l ments<span class=\"badge badge-accent\">NOUVEAU</span></p>",
+      "value": [
+        {
+          "_key": "tY3hmM47tVfR",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "phYGJZynoodk",
+              "text": "l ments",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "SLCSe8gxWQix",
+              "text": "NOUVEAU",
+              "_type": "span",
+              "marks": [
+                "VVWU7cTFHQ0v"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "VVWU7cTFHQ0v",
+              "_type": "styled",
+              "className": "badge badge-accent"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-button-menu-aria": "Menu",
+    "modal-a-1-800-123-654": "+1 800 123 654 987",
+    "modal-a-facebook-aria": "facebook",
+    "modal-a-facebook-href": "https://www.facebook.com",
+    "modal-a-linkedin-aria": "linkedin",
+    "modal-a-linkedin-href": "https://www.linkedin.com",
+    "modal-a-instagram-aria": "instagram",
+    "modal-a-instagram-href": "https://www.instagram.com",
+    "nav-group-tarification": {
+      "repeatable": [
+        {
+          "_id": "kp98P8RC9J",
+          "a-tarification": "Tarification",
+          "a-tarification-href": "https://folex-astro.pages.dev/pricing/"
+        },
+        {
+          "_id": "aq7rNRjIb9",
+          "a-tarification": "quipe",
+          "a-tarification-href": "https://folex-astro.pages.dev/team/"
+        },
+        {
+          "_id": "eTNMxiaHT2",
+          "a-tarification": "quipe simple",
+          "a-tarification-href": "https://folex-astro.pages.dev/team/daniyel-karlos/"
+        },
+        {
+          "_id": "DNrdndMd4A",
+          "a-tarification": "FAQ",
+          "a-tarification-href": "https://folex-astro.pages.dev/faq/"
+        },
+        {
+          "_id": "d_vjFYgLP3",
+          "a-tarification": "Contact",
+          "a-tarification-href": "https://folex-astro.pages.dev/contact/"
+        },
+        {
+          "_id": "h4snOZsCem",
+          "a-tarification": "Conditions de vente",
+          "a-tarification-href": "https://folex-astro.pages.dev/terms-conditions/"
+        },
+        {
+          "_id": "l7OSyzhmgo",
+          "a-tarification": "404",
+          "a-tarification-href": "https://folex-astro.pages.dev/404/"
+        }
+      ]
+    },
+    "sec1-span-portfolio-02": "Portfolio 02",
+    "fixed-a-buy-pro-version": {
+      "href": "https://getastrothemes.com/astro-themes/folex/",
+      "label": "Buy PRO Version"
+    },
+    "nav-a-agence-de-dgratuit": {
+      "html": "<p>Agence de d<span class=\"badge badge-success\">GRATUIT</span></p>",
+      "value": [
+        {
+          "_key": "Trn0FzRNiD5A",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "oD4UZwIpKgWI",
+              "text": "Agence de d",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "qv4od31sHG2g",
+              "text": "GRATUIT",
+              "_type": "span",
+              "marks": [
+                "wDY9zFuGvmzc"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "wDY9zFuGvmzc",
+              "_type": "styled",
+              "className": "badge badge-success"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-a-l-mentsnouveau-href": "https://folex-astro.pages.dev/elements/",
+    "nav-group-agence-digitale": {
+      "repeatable": [
+        {
+          "_id": "Cihb-ZtBAu",
+          "a-agence-digitale": "Agence digitale",
+          "a-agence-digitale-href": "https://folex-astro.pages.dev/"
+        },
+        {
+          "_id": "ctZkKHL-fr",
+          "a-agence-digitale": "Agence cr atrice",
+          "a-agence-digitale-href": "https://folex-astro.pages.dev/creative-agency/"
+        },
+        {
+          "_id": "-iY9qcuONj",
+          "a-agence-digitale": "Portfolio personnel",
+          "a-agence-digitale-href": "https://folex-astro.pages.dev/personal-portfolio/"
+        }
+      ]
+    },
+    "modal-a-1-800-123-654-href": "tel:+1800123654987",
+    "modal-a-discutons-ensemble": "Discutons ensemble",
+    "modal-a-folexagencymailcom": "folex.agency@mail.com",
+    "nav-img-brand-logo-of-folex": {
+      "id": "7fa2f41a-d326-4a38-95f0-61a75af424f5",
+      "url": "https://cdn.bettercms.ai/media/7fa2f41a-d326-4a38-95f0-61a75af424f5/logo.svg?v=1",
+      "name": "logo.svg",
+      "altText": "Brand logo of folex"
+    },
+    "optimisation-group-catgorie": {
+      "repeatable": [
+        {
+          "_id": "a-4UhrIKGN",
+          "span-catgorie": "Catégorie :",
+          "p-branding-dveloppement-marketing": {
+            "html": "Branding, Développement, Marketing",
+            "value": [
+              {
+                "_key": "piD4jdpZ2kVx",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "3aBD3gg8fIJo",
+                    "text": "Branding, Développement, Marketing",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "WVJ3VgZUn0",
+          "span-catgorie": "Logiciels :",
+          "p-branding-dveloppement-marketing": {
+            "html": "WordPress, Figma",
+            "value": [
+              {
+                "_key": "3R8q14nTeYoc",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "gYOYkNisxHNh",
+                    "text": "WordPress, Figma",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "weuopL_-28",
+          "span-catgorie": "Service :",
+          "p-branding-dveloppement-marketing": {
+            "html": "Développement",
+            "value": [
+              {
+                "_key": "Qs72j9zJpaor",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "eekOllYNQhwI",
+                    "text": "Développement",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "BLbhubSec5",
+          "span-catgorie": "Client :",
+          "p-branding-dveloppement-marketing": {
+            "html": "Eunice Mills",
+            "value": [
+              {
+                "_key": "SBAobgsez0Gq",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "7XiPz5DOeDnk",
+                    "text": "Eunice Mills",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "bnreJzgQVs",
+          "span-catgorie": "Date :",
+          "p-branding-dveloppement-marketing": {
+            "html": "12 juin 2022",
+            "value": [
+              {
+                "_key": "YphtLdHV55vu",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Gq5qxSCALKKx",
+                    "text": "12 juin 2022",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "nav-img-brand-logo-of-folex-2": {
+      "id": "d31a3dfd-04ab-4f62-9a73-28e51a4d1702",
+      "url": "https://cdn.bettercms.ai/media/d31a3dfd-04ab-4f62-9a73-28e51a4d1702/logo-light.svg?v=1",
+      "name": "logo-light.svg",
+      "altText": "Brand logo of folex"
+    },
+    "footer-h2-travaillons-ensemble": "Travaillons Ensemble",
+    "modal-p-nous-sommes-une-agence": {
+      "html": "Nous sommes une agence numérique qui aide les entreprises à créer des expériences immersives.",
+      "value": [
+        {
+          "_key": "Z7iGNcBKZ0zH",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "CsgwfhzukKUH",
+              "text": "Nous sommes une agence numérique qui aide les entreprises à créer des expériences immersives.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-a-brand-logo-of-folex-href": "/fr/",
+    "footer-p-nous-sommes-une-agence": {
+      "html": "Nous sommes une agence digitale qui aide les entreprises à créer des expériences utilisateur immersives et engageantes",
+      "value": [
+        {
+          "_key": "y8FSyZeWAOwU",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Su8v6pwpUBXE",
+              "text": "Nous sommes une agence digitale qui aide les entreprises à créer des expériences utilisateur immersives et engageantes",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "modal-a-folexagencymailcom-href": "mailto:folex.agency@mail.com",
+    "modal-address-27-division-st-new": {
+      "html": "27 Division St, New York,<br/>NY 10002, USA",
+      "value": [
+        {
+          "_key": "1t39TFxigFEj",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "F50oWx5MhIrH",
+              "text": "27 Division St, New York,",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "vJ1LkmnGKFqg",
+              "text": "\n",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "dGR9LJRGKbOm",
+              "text": "NY 10002, USA",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "optimisation-a-portfolio-prcdent": {
+      "href": "/fr/portfolio/custom-portfolio-slug/",
+      "label": "Portfolio précédent"
+    },
+    "optimisation-a-portfolio-suivant": {
+      "href": "/fr/portfolio/portfolio-03/",
+      "label": "Portfolio suivant"
+    },
+    "optimisation-nav-pagination-aria": "Pagination",
+    "footer-li-ralis-avec-getastrothemes": {
+      "html": "<p>Réalisé avec <a href=\"https://getastrothemes.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Getastrothemes</a></p>",
+      "value": [
+        {
+          "_key": "nG7OYCRqBFNV",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "zhh2WIkoQQ1z",
+              "text": "Réalisé avec ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "OVZgKiLOspR4",
+              "text": "Getastrothemes",
+              "_type": "span",
+              "marks": [
+                "pijFLG8KA90o"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "rel": "noopener",
+              "_key": "pijFLG8KA90o",
+              "href": "https://getastrothemes.com/",
+              "_type": "link",
+              "target": "_blank"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "optimisation-button-next-slide-aria": "Next slide",
+    "footer-span-droits-dauteur-2026-folex": "Droits d’auteur © 2026 Folex",
+    "optimisation-button-previous-slide-aria": "Previous slide",
+    "optimisation-h1-optimisation-de-lefficacit-de": "Optimisation de l'efficacité de la chaîne d'approvisionnement",
+    "optimisation-img-optimisation-de-lefficacit-de": {
+      "id": "f82613b0-efdd-4dde-83fe-02e84b9d3a94",
+      "url": "https://cdn.bettercms.ai/media/f82613b0-efdd-4dde-83fe-02e84b9d3a94/2.webp?v=1",
+      "name": "2.webp",
+      "altText": "Optimisation de l'efficacité de la chaîne d'approvisionnement image 1"
+    },
+    "optimisation-img-optimisation-de-lefficacit-de-2": {
+      "id": "4e78d298-7130-44e7-94bf-8605b72a63f2",
+      "url": "https://cdn.bettercms.ai/media/4e78d298-7130-44e7-94bf-8605b72a63f2/3.webp?v=1",
+      "name": "3.webp",
+      "altText": "Optimisation de l'efficacité de la chaîne d'approvisionnement image 2"
+    },
+    "optimisation-img-optimisation-de-lefficacit-de-3": {
+      "id": "ddf0d732-0d07-4b66-982b-f313ad73f780",
+      "url": "https://cdn.bettercms.ai/media/ddf0d732-0d07-4b66-982b-f313ad73f780/4.webp?v=1",
+      "name": "4.webp",
+      "altText": "Optimisation de l'efficacité de la chaîne d'approvisionnement image 3"
+    },
+    "optimisation-img-optimisation-de-lefficacit-de-4": {
+      "id": "bdf41fea-e29d-406a-93b8-2a603a800c78",
+      "url": "https://cdn.bettercms.ai/media/bdf41fea-e29d-406a-93b8-2a603a800c78/5.webp?v=1",
+      "name": "5.webp",
+      "altText": "Optimisation de l'efficacité de la chaîne d'approvisionnement image 4"
+    },
+    "optimisation-body-basecreate-est-heureux-dannoncer": {
+      "html": "<p>BaseCreate est heureux d’annoncer qu’il a été mandaté par Leighton Asia pour repositionner sa marque. Nous aiderons Leighton Asia à faire évoluer sa stratégie de marque et serons responsables de la mise à jour de l’identité de marque, du site web et des autres supports.</p><p>Depuis près de 50 ans, Leighton Asia, l’une des plus grandes et respectées entreprises de construction de la région, construit progressivement un avenir meilleur en combinant expertise internationale et intelligence locale. Pendant ce temps, Leighton a livré certains des bâtiments prestigieux et projets d’infrastructure transformationnels d’Asie.</p><h3>Défi &amp; Solution</h3><p>Future, qui cherche à devenir leader dans l’industrie en matière d’innovation technologique et de pratiques de construction durables pour offrir une valeur durable à ses clients.</p><h4>Résultat Final</h4><p>Depuis près de 50 ans, Leighton Asia, l’une des plus grandes et respectées entreprises de construction de la région, construit progressivement un avenir meilleur en combinant expertise internationale et intelligence locale. Pendant ce temps, Leighton a livré certains des bâtiments prestigieux et projets d’infrastructure transformationnels d’Asie.</p>",
+      "value": [
+        {
+          "_key": "UcHN2R04TC76",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "H0NBpPZjpHjw",
+              "text": "BaseCreate est heureux d’annoncer qu’il a été mandaté par Leighton Asia pour repositionner sa marque. Nous aiderons Leighton Asia à faire évoluer sa stratégie de marque et serons responsables de la mise à jour de l’identité de marque, du site web et des autres supports.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "cSLyhkF20ugK",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ti3volBcFzHu",
+              "text": "Depuis près de 50 ans, Leighton Asia, l’une des plus grandes et respectées entreprises de construction de la région, construit progressivement un avenir meilleur en combinant expertise internationale et intelligence locale. Pendant ce temps, Leighton a livré certains des bâtiments prestigieux et projets d’infrastructure transformationnels d’Asie.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "yRpdrLS8Hnbg",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "boeoDT2fj9gK",
+              "text": "Défi & Solution",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "6rBz0pUclzk5",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "WH4vdG6Nl4a5",
+              "text": "Future, qui cherche à devenir leader dans l’industrie en matière d’innovation technologique et de pratiques de construction durables pour offrir une valeur durable à ses clients.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "blCaYicvrYNz",
+          "_type": "block",
+          "style": "h4",
+          "children": [
+            {
+              "_key": "XRU8mhCYdrHX",
+              "text": "Résultat Final",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "0X2xpyVH0xhk",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "4nsCaU0peH8l",
+              "text": "Depuis près de 50 ans, Leighton Asia, l’une des plus grandes et respectées entreprises de construction de la région, construit progressivement un avenir meilleur en combinant expertise internationale et intelligence locale. Pendant ce temps, Leighton a livré certains des bâtiments prestigieux et projets d’infrastructure transformationnels d’Asie.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "optimisation-astro-swiper-portfolio-image-slider-aria": "Portfolio image slider"
+  }
+}

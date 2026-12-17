@@ -1,0 +1,43 @@
+{
+  "id": "cd2b76dc-e232-4066-bd50-6d2acc89c0a4",
+  "slug": "portfolio",
+  "title": "Portfolio",
+  "blocks": [
+    {
+      "id": "AXT98KRsxyblMWLErDBnp",
+      "type": "component",
+      "label": "Body",
+      "props": {
+        "bind": "body",
+        "componentId": "5442bd3a-99da-4fbd-a5a7-7254c31a42b9"
+      }
+    },
+    {
+      "id": "8i2Fb9paI7E8Tom-OuEq5",
+      "type": "component",
+      "label": "Gallery",
+      "props": {
+        "bind": "gallery",
+        "componentId": "48424b26-6439-45e4-acdc-323877a4b0c8"
+      }
+    },
+    {
+      "id": "vukRU4juZ5WPHihz1MM9a",
+      "type": "component",
+      "label": "Information",
+      "props": {
+        "bind": "information",
+        "componentId": "6e9c7c4b-2be9-4597-88fc-7875f257dbfc"
+      }
+    },
+    {
+      "id": "ZmOXWUaK9vFpkWFjrMTCO",
+      "type": "component",
+      "label": "Links",
+      "props": {
+        "bind": "group",
+        "componentId": "4aab817d-958d-4c50-934e-68c9315ce586"
+      }
+    }
+  ]
+}

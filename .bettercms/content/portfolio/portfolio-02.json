@@ -1,0 +1,226 @@
+{
+  "id": "331e15a2-b9b0-4f23-8595-73b14900cf33",
+  "model": "portfolio",
+  "slug": "portfolio-02",
+  "locale": null,
+  "data": {
+    "body": [
+      {
+        "_key": "k43",
+        "_type": "block",
+        "style": "normal",
+        "children": [
+          {
+            "_key": "k44",
+            "text": "BaseCreate is pleased to announce that it has been commissioned by Leighton Asia reposition its brand. We will help Leighton Asia evolve its brand strategy, and will be responsible updating Leighton Asia’s brand identity, website, and other collaterals. For almost 50 years Leighton Asia, one of the region’s largest and most respected construction companies, has been progressively building for a better future by leveraging international expertise with local intelligence. In that time Leighton has delivered some of",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k47",
+        "_type": "block",
+        "style": "normal",
+        "children": [
+          {
+            "_key": "k48",
+            "text": "Asia’s prestigious buildings and transformational infrastructure projects.",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k51",
+        "_type": "block",
+        "style": "h3",
+        "children": [
+          {
+            "_key": "k52",
+            "text": "Challenge & Solution",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k55",
+        "_type": "block",
+        "style": "normal",
+        "children": [
+          {
+            "_key": "k56",
+            "text": "Future, as it seeks to lead the industry in technological innovation and sustainable building practices to deliver long-lasting value for its clients.",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k59",
+        "_type": "block",
+        "style": "h4",
+        "children": [
+          {
+            "_key": "k60",
+            "text": "Final Result",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      },
+      {
+        "_key": "k63",
+        "_type": "block",
+        "style": "normal",
+        "children": [
+          {
+            "_key": "k64",
+            "text": "For almost 50 years Leighton Asia, one of the region’s largest and most respected construction companies, has been progressively building for a better future by leveraging international expertise with local intelligence. In that time Leighton has delivered some of Asia’s prestigious buildings and transformational infrastructure projects.",
+            "_type": "span",
+            "marks": []
+          }
+        ],
+        "markDefs": []
+      }
+    ],
+    "cover": null,
+    "group": {
+      "repeatable": [
+        {
+          "_id": "uzrKV9_sOR",
+          "_key": "m48osgus5p6",
+          "button": {
+            "href": "https://folex-astro.pages.dev/pricing/",
+            "label": "Pricing"
+          }
+        },
+        {
+          "_id": "kdonsINQ3o",
+          "_key": "m1i0qdytxkxm",
+          "button": {
+            "href": "https://folex-astro.pages.dev/team/",
+            "label": "Team"
+          }
+        },
+        {
+          "_id": "59fjF7wfNz",
+          "_key": "m1czd7j75sq1",
+          "button": {
+            "href": "https://folex-astro.pages.dev/team/daniyel-karlos/",
+            "label": "Team Single"
+          }
+        },
+        {
+          "_id": "zSE0M_tYpw",
+          "_key": "m1xk4wmfhu0b",
+          "button": {
+            "href": "https://folex-astro.pages.dev/faq/",
+            "label": "Faqs"
+          }
+        },
+        {
+          "_id": "J2_tK2uKSS",
+          "_key": "m1hua7925jos",
+          "button": {
+            "href": "https://folex-astro.pages.dev/contact/",
+            "label": "Contact"
+          }
+        },
+        {
+          "_id": "I3OBKaZHBf",
+          "_key": "mq7bxgc9chs",
+          "button": {
+            "href": "https://folex-astro.pages.dev/terms-conditions/",
+            "label": "Terms & Conditions"
+          }
+        },
+        {
+          "_id": "fGvQr7YXOC",
+          "_key": "mx3f8aba8te",
+          "button": {
+            "href": "https://folex-astro.pages.dev/404/",
+            "label": "404"
+          }
+        }
+      ]
+    },
+    "title": "Optimizing Supply Chain Efficiency",
+    "gallery": {
+      "repeatable": [
+        {
+          "_id": "d4zm5h3j5a",
+          "gallery_image": {
+            "id": "f82613b0-efdd-4dde-83fe-02e84b9d3a94",
+            "url": "https://cdn.bettercms.ai/media/f82613b0-efdd-4dde-83fe-02e84b9d3a94/2.webp?v=1",
+            "name": "2.webp",
+            "altText": "Optimisation de l'efficacité de la chaîne d'approvisionnement"
+          }
+        },
+        {
+          "_id": "-RMl4J6bJt",
+          "gallery_image": {
+            "id": "4e78d298-7130-44e7-94bf-8605b72a63f2",
+            "url": "https://cdn.bettercms.ai/media/4e78d298-7130-44e7-94bf-8605b72a63f2/3.webp?v=1",
+            "name": "3.webp",
+            "altText": "Enhancing Workplace Safety Protocols"
+          }
+        },
+        {
+          "_id": "JDZ8cadGHk",
+          "gallery_image": {
+            "id": "ddf0d732-0d07-4b66-982b-f313ad73f780",
+            "url": "https://cdn.bettercms.ai/media/ddf0d732-0d07-4b66-982b-f313ad73f780/4.webp?v=1",
+            "name": "4.webp",
+            "altText": "Streamlining Financial Reporting"
+          }
+        },
+        {
+          "_id": "siLKzULh7v",
+          "gallery_image": {
+            "id": "bdf41fea-e29d-406a-93b8-2a603a800c78",
+            "url": "https://cdn.bettercms.ai/media/bdf41fea-e29d-406a-93b8-2a603a800c78/5.webp?v=1",
+            "name": "5.webp",
+            "altText": "Scanner de Conformité à la Lutte contre le Blanchiment d'Argent image 4"
+          }
+        }
+      ]
+    },
+    "description": "A highly customizable creative agency business theme built with Tailwind CSS and Astro Js",
+    "information": {
+      "repeatable": [
+        {
+          "_id": "fotI8bgmmI",
+          "info_label": "Category:",
+          "info_value": "Branding, Development, Marketing"
+        },
+        {
+          "_id": "Xz0L-0BELz",
+          "info_label": "Software:",
+          "info_value": "WordPress, Figma"
+        },
+        {
+          "_id": "BRpNP4w57g",
+          "info_label": "Service:",
+          "info_value": "Development"
+        },
+        {
+          "_id": "KTIA4xF9wx",
+          "info_label": "Client:",
+          "info_value": "Eunice Mills"
+        },
+        {
+          "_id": "fJbFCYaiHM",
+          "info_label": "Date:",
+          "info_value": "June 12, 2022"
+        }
+      ]
+    }
+  }
+}

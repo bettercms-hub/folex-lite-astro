@@ -1,0 +1,954 @@
+{
+  "id": "95013c1c-cc09-466c-833d-504f6caed12d",
+  "model": "terms-conditions",
+  "slug": "terms-conditions",
+  "locale": null,
+  "data": {
+    "nav-span-fr": "fr",
+    "nav-a-propos": "propos",
+    "nav-a-accueil": "Accueil",
+    "nav-a-english": "english",
+    "nav-icon-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJ3LTQiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxwYXRoIGQ9Ik0xLjI4OTA2IDMuNzU4MjdIMTAuNzcyM002LjAzMDY3IDIuMTc3NzNWMy43NTgyN004LjY2NDkgMTQuODIyTDExLjgyNiA3LjQ0NjE5TDE0Ljk4NyAxNC44MjJNOS42MzYyNyAxMi43MTQ2SDE0LjAxNTdNOC45NzExMyAzLjc1ODI3QzguOTcxMTMgMy43NTgyNyA4LjE3MDk4IDYuODUzNDkgNi4yNjExNyA5LjE5MTM2QzQuMzUxMzUgMTEuNTI5MiAyLjM0Mjc1IDEyLjcxNDYgMi4zNDI3NSAxMi43MTQ2IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuMDUzNjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPgogIDxwYXRoIGQ9Ik04LjEzNjY0IDExLjEzMzdDOC4xMzY2NCAxMS4xMzM3IDYuOTg0MTYgMTAuMjQ0NiA1Ljc2NTgzIDguNjY0MUM0LjU0NzUgNy4wODM1NiAzLjkyMTg4IDUuODY1MjMgMy45MjE4OCA1Ljg2NTIzIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuMDUzNjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9wYXRoPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "nav-span-blog": "Blog",
+    "nav-span-pages": "Pages",
+    "modal-icon-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzFyZW1dIHctWzFyZW1dIGhvdmVyOnRleHQtYWNjZW50IiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzEyOTlfMTEzMDIpIj4KPHJlY3Qgd2lkdGg9IjI1IiBoZWlnaHQ9IjI1IiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfMTI5OV8xMTMwMikiIGZpbGwtb3BhY2l0eT0iMC4wMiI+PC9yZWN0Pgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTAuNSAxMi41NjdDMC41IDE4LjUzMyA0LjgzMyAyMy40OTQgMTAuNSAyNC41VjE1LjgzM0g3LjVWMTIuNUgxMC41VjkuODMzQzEwLjUgNi44MzMgMTIuNDMzIDUuMTY3IDE1LjE2NyA1LjE2N0MxNi4wMzMgNS4xNjcgMTYuOTY3IDUuMyAxNy44MzMgNS40MzNWOC41SDE2LjNDMTQuODMzIDguNSAxNC41IDkuMjMzIDE0LjUgMTAuMTY3VjEyLjVIMTcuN0wxNy4xNjcgMTUuODMzSDE0LjVWMjQuNUMyMC4xNjcgMjMuNDk0IDI0LjUgMTguNTM0IDI0LjUgMTIuNTY3QzI0LjUgNS45MyAxOS4xIDAuNSAxMi41IDAuNUM1LjkgMC41IDAuNSA1LjkzIDAuNSAxMi41NjdaIiBmaWxsPSIjRjlGQkZGIj48L3BhdGg+CjwvZz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8xMjk5XzExMzAyIiB4MT0iMTIuNSIgeTE9IjAiIHgyPSIxMi41IiB5Mj0iMjUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiPjwvc3RvcD4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSJ3aGl0ZSIgc3RvcC1vcGFjaXR5PSIwIj48L3N0b3A+CjwvbGluZWFyR3JhZGllbnQ+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMTI5OV8xMTMwMiI+CjxyZWN0IHdpZHRoPSIyNSIgaGVpZ2h0PSIyNSIgZmlsbD0id2hpdGUiPjwvcmVjdD4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "nav-a-commencer": "Commencer",
+    "nav-icon-icon-2": {
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBjbGFzcz0idGV4dC1kYXJrIiB3aWR0aD0iMjRweCIgaGVpZ2h0PSIyNHB4IiB2aWV3Qm94PSIwIDAgMjQgMjQiIHZlcnNpb249IjEuMSIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgZmlsbD0iY3VycmVudENvbG9yIj48ZyBpZD0iU1ZHUmVwb19iZ0NhcnJpZXIiIHN0cm9rZS13aWR0aD0iMCI+PC9nPjxnIGlkPSJTVkdSZXBvX3RyYWNlckNhcnJpZXIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PC9nPjxnIGlkPSJTVkdSZXBvX2ljb25DYXJyaWVyIj48c3R5bGUgdHlwZT0idGV4dC9jc3MiPgogICAgICAgICAgICAuc3QwIHsKICAgICAgICAgICAgICBvcGFjaXR5OiAwLjI7CiAgICAgICAgICAgICAgZmlsbDogbm9uZTsKICAgICAgICAgICAgICBzdHJva2Utd2lkdGg6IDVlLTI7CiAgICAgICAgICAgICAgc3Ryb2tlLW1pdGVybGltaXQ6IDEwOwogICAgICAgICAgICB9CiAgICAgICAgICA8L3N0eWxlPjxnIGlkPSJncmlkX3N5c3RlbSI+PC9nPjxnIGlkPSJfaWNvbnMiPjxwYXRoIGQ9Ik01LjMsMTguN0M1LjUsMTguOSw1LjcsMTksNiwxOXMwLjUtMC4xLDAuNy0wLjNsNS4zLTUuM2w1LjMsNS4zYzAuMiwwLjIsMC41LDAuMywwLjcsMC4zczAuNS0wLjEsMC43LTAuMyBjMC40LTAuNCwwLjQtMSwwLTEuNEwxMy40LDEybDUuMy01LjNjMC40LTAuNCwwLjQtMSwwLTEuNHMtMS0wLjQtMS40LDBMMTIsMTAuNkw2LjcsNS4zYy0wLjQtMC40LTEtMC40LTEuNCwwcy0wLjQsMSwwLDEuNCBsNS4zLDUuM2wtNS4zLDUuM0M0LjksMTcuNyw0LjksMTguMyw1LjMsMTguN3oiPjwvcGF0aD48L2c+PC9nPjwvc3ZnPg==",
+      "altText": ""
+    },
+    "footer-icon-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzEuMzc1cmVtXSB3LVsxLjM3NXJlbV0gaG92ZXI6c2NhbGUtMTEwIiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzEyOTlfMTEzMDIpIj4KPHJlY3Qgd2lkdGg9IjI1IiBoZWlnaHQ9IjI1IiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfMTI5OV8xMTMwMikiIGZpbGwtb3BhY2l0eT0iMC4wMiI+PC9yZWN0Pgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTAuNSAxMi41NjdDMC41IDE4LjUzMyA0LjgzMyAyMy40OTQgMTAuNSAyNC41VjE1LjgzM0g3LjVWMTIuNUgxMC41VjkuODMzQzEwLjUgNi44MzMgMTIuNDMzIDUuMTY3IDE1LjE2NyA1LjE2N0MxNi4wMzMgNS4xNjcgMTYuOTY3IDUuMyAxNy44MzMgNS40MzNWOC41SDE2LjNDMTQuODMzIDguNSAxNC41IDkuMjMzIDE0LjUgMTAuMTY3VjEyLjVIMTcuN0wxNy4xNjcgMTUuODMzSDE0LjVWMjQuNUMyMC4xNjcgMjMuNDk0IDI0LjUgMTguNTM0IDI0LjUgMTIuNTY3QzI0LjUgNS45MyAxOS4xIDAuNSAxMi41IDAuNUM1LjkgMC41IDAuNSA1LjkzIDAuNSAxMi41NjdaIiBmaWxsPSIjRjlGQkZGIj48L3BhdGg+CjwvZz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8xMjk5XzExMzAyIiB4MT0iMTIuNSIgeTE9IjAiIHgyPSIxMi41IiB5Mj0iMjUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KPHN0b3Agc3RvcC1jb2xvcj0id2hpdGUiPjwvc3RvcD4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSJ3aGl0ZSIgc3RvcC1vcGFjaXR5PSIwIj48L3N0b3A+CjwvbGluZWFyR3JhZGllbnQ+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMTI5OV8xMTMwMiI+CjxyZWN0IHdpZHRoPSIyNSIgaGVpZ2h0PSIyNSIgZmlsbD0id2hpdGUiPjwvcmVjdD4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "nav-group-grille": {
+      "repeatable": [
+        {
+          "_id": "3RV86zXFk2",
+          "a-grille": "Grille",
+          "a-grille-href": "https://folex-astro.pages.dev/services/"
+        },
+        {
+          "_id": "p1vF53hKL1",
+          "a-grille": "Deux colonnes",
+          "a-grille-href": "https://folex-astro.pages.dev/services/two-column/"
+        },
+        {
+          "_id": "BsO8dUgKYp",
+          "a-grille": "Accordion",
+          "a-grille-href": "https://folex-astro.pages.dev/services/accordion/"
+        },
+        {
+          "_id": "HK5ljsIl6K",
+          "a-grille": "Simple",
+          "a-grille-href": "https://folex-astro.pages.dev/services/branding-design/"
+        }
+      ]
+    },
+    "modal-icon-icon-2": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzFyZW1dIHctWzFyZW1dIGhvdmVyOnRleHQtYWNjZW50IiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8Zz4KICAgIDxwYXRoIGQ9Ik0xOS42ODc1IDEuMTcxODhIMjMuNTIxNEwxNS4xNDY0IDEwLjc2ODNMMjUgMjMuODI5SDE3LjI4NTdMMTEuMjM5MyAxNS45MDk0TDQuMzI4NTcgMjMuODI5SDAuNDkxMDcxTDkuNDQ4MjEgMTMuNTYxMkwwIDEuMTczNjZINy45MTA3MUwxMy4zNjc5IDguNDExMTZMMTkuNjg3NSAxLjE3MTg4Wk0xOC4zMzkzIDIxLjUyOUgyMC40NjQzTDYuNzUgMy4zNTIyM0g0LjQ3MTQzTDE4LjMzOTMgMjEuNTI5WiIgZmlsbD0iI2ZmZiI+PC9wYXRoPgogIDwvZz4KPC9zdmc+",
+      "altText": ""
+    },
+    "modal-icon-icon-3": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzFyZW1dIHctWzFyZW1dIGhvdmVyOnRleHQtYWNjZW50IiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCBkPSJNMTMuNTY4MiAyLjA4MDA4QzE0Ljc0IDIuMDgzMiAxNS4zMzQ4IDIuMDg5NDUgMTUuODQ4NCAyLjEwNDA0TDE2LjA1MDUgMi4xMTEzM0MxNi4yODM4IDIuMTE5NjYgMTYuNTE0IDIuMTMwMDggMTYuNzkyMSAyLjE0MjU4QzE3LjkwMDUgMi4xOTQ2NiAxOC42NTY3IDIuMzY5NjYgMTkuMzIwMyAyLjYyNjk1QzIwLjAwNzggMi44OTE1NCAyMC41ODY5IDMuMjQ5ODcgMjEuMTY2MSAzLjgyNzk5QzIxLjY5NiA0LjM0ODU1IDIyLjEwNTkgNC45Nzg0OSAyMi4zNjcxIDUuNjczODNDMjIuNjI0NCA2LjMzNzM3IDIyLjc5OTQgNy4wOTM2MiAyMi44NTE1IDguMjAyOTlDMjIuODY0IDguNDgwMDggMjIuODc0NCA4LjcxMDI5IDIyLjg4MjggOC45NDQ2NkwyMi44ODkgOS4xNDY3NEMyMi45MDQ2IDkuNjU5MjQgMjIuOTEwOSAxMC4yNTQgMjIuOTEzIDExLjQyNTlMMjIuOTE0IDEyLjIwM1YxMy41Njc2QzIyLjkxNjUgMTQuMzI3NCAyMi45MDg2IDE1LjA4NzIgMjIuODkgMTUuODQ2N0wyMi44ODM4IDE2LjA0ODhDMjIuODc1NSAxNi4yODMyIDIyLjg2NSAxNi41MTM0IDIyLjg1MjUgMTYuNzkwNUMyMi44MDA1IDE3Ljg5OTkgMjIuNjIzNCAxOC42NTUxIDIyLjM2NzEgMTkuMzE5N0MyMi4xMDU5IDIwLjAxNSAyMS42OTYgMjAuNjQ0OSAyMS4xNjYxIDIxLjE2NTVDMjAuNjQ1NSAyMS42OTU0IDIwLjAxNTYgMjIuMTA1MyAxOS4zMjAzIDIyLjM2NjVDMTguNjU2NyAyMi42MjM4IDE3LjkwMDUgMjIuNzk4OCAxNi43OTIxIDIyLjg1MDlMMTYuMDUwNSAyMi44ODIyTDE1Ljg0ODQgMjIuODg4NEMxNS4zMzQ4IDIyLjkwMyAxNC43NCAyMi45MTAzIDEzLjU2ODIgMjIuOTEyNEwxMi43OTExIDIyLjkxMzRIMTEuNDI3NUMxMC42Njc0IDIyLjkxNjEgOS45MDcyNiAyMi45MDgxIDkuMTQ3MzQgMjIuODg5NUw4Ljk0NTI1IDIyLjg4MzJDOC42OTc5NyAyMi44NzM4IDguNDUwNzUgMjIuODYzMSA4LjIwMzU5IDIyLjg1MDlDNy4wOTUyNSAyMi43OTg4IDYuMzM5IDIyLjYyMzggNS42NzQ0MiAyMi4zNjY1QzQuOTc5NDUgMjIuMTA1MSA0LjM0OTg4IDIxLjY5NTMgMy44Mjk2MyAyMS4xNjU1QzMuMjk5MzYgMjAuNjQ1IDIuODg5MTIgMjAuMDE1MSAyLjYyNzU1IDE5LjMxOTdDMi4zNzAyNSAxOC42NTYxIDIuMTk1MjUgMTcuODk5OSAyLjE0MzE3IDE2Ljc5MDVMMi4xMTE5MiAxNi4wNDg4TDIuMTA2NzEgMTUuODQ2N0MyLjA4NzUxIDE1LjA4NzIgMi4wNzg4MyAxNC4zMjc0IDIuMDgwNjcgMTMuNTY3NlYxMS40MjU5QzIuMDc3NzkgMTAuNjY2MSAyLjA4NTQzIDkuOTA2MzIgMi4xMDM1OSA5LjE0Njc0TDIuMTEwODggOC45NDQ2NkMyLjExOTIxIDguNzEwMjkgMi4xMjk2MyA4LjQ4MDA4IDIuMTQyMTMgOC4yMDI5OUMyLjE5NDIxIDcuMDkzNjIgMi4zNjkyMSA2LjMzODQxIDIuNjI2NSA1LjY3MzgzQzIuODg4NjkgNC45NzgyIDMuMjk5NjUgNC4zNDgyNCAzLjgzMDY3IDMuODI3OTlDNC4zNTA2MiAzLjI5ODM2IDQuOTc5ODIgMi44ODg0OSA1LjY3NDQyIDIuNjI2OTVDNi4zMzkgMi4zNjk2NiA3LjA5NDIxIDIuMTk0NjYgOC4yMDM1OSAyLjE0MjU4QzguNDgwNjcgMi4xMzAwOCA4LjcxMTkyIDIuMTE5NjYgOC45NDUyNSAyLjExMTMzTDkuMTQ3MzQgMi4xMDUwOEM5LjkwNjkxIDIuMDg2NTcgMTAuNjY2NyAyLjA3ODU4IDExLjQyNjUgMi4wODExMkwxMy41NjgyIDIuMDgwMDhaTTEyLjQ5NzMgNy4yODg0MUMxMS4xMTYgNy4yODg0MSA5Ljc5MTI0IDcuODM3MTQgOC44MTQ0OSA4LjgxMzlDNy44Mzc3NCA5Ljc5MDY1IDcuMjg5IDExLjExNTQgNy4yODkgMTIuNDk2N0M3LjI4OSAxMy44NzgxIDcuODM3NzQgMTUuMjAyOCA4LjgxNDQ5IDE2LjE3OTZDOS43OTEyNCAxNy4xNTYzIDExLjExNiAxNy43MDUxIDEyLjQ5NzMgMTcuNzA1MUMxMy44Nzg3IDE3LjcwNTEgMTUuMjAzNCAxNy4xNTYzIDE2LjE4MDIgMTYuMTc5NkMxNy4xNTY5IDE1LjIwMjggMTcuNzA1NyAxMy44NzgxIDE3LjcwNTcgMTIuNDk2N0MxNy43MDU3IDExLjExNTQgMTcuMTU2OSA5Ljc5MDY1IDE2LjE4MDIgOC44MTM5QzE1LjIwMzQgNy44MzcxNCAxMy44Nzg3IDcuMjg4NDEgMTIuNDk3MyA3LjI4ODQxWk0xMi40OTczIDkuMzcxNzRDMTIuOTA3NyA5LjM3MTY4IDEzLjMxNDEgOS40NTI0NCAxMy42OTMzIDkuNjA5NDJDMTQuMDcyNCA5Ljc2NjQgMTQuNDE3IDkuOTk2NTMgMTQuNzA3MiAxMC4yODY3QzE0Ljk5NzQgMTAuNTc2OCAxNS4yMjc3IDEwLjkyMTMgMTUuMzg0OCAxMS4zMDA0QzE1LjU0MTkgMTEuNjc5NSAxNS42MjI4IDEyLjA4NTggMTUuNjIyOSAxMi40OTYyQzE1LjYyMjkgMTIuOTA2NiAxNS41NDIyIDEzLjMxMyAxNS4zODUyIDEzLjY5MjFDMTUuMjI4MiAxNC4wNzEzIDE0Ljk5ODEgMTQuNDE1OSAxNC43MDc5IDE0LjcwNjFDMTQuNDE3OCAxNC45OTYzIDE0LjA3MzMgMTUuMjI2NiAxMy42OTQyIDE1LjM4MzdDMTMuMzE1MSAxNS41NDA4IDEyLjkwODggMTUuNjIxNyAxMi40OTg0IDE1LjYyMTdDMTEuNjY5NiAxNS42MjE3IDEwLjg3NDcgMTUuMjkyNSAxMC4yODg3IDE0LjcwNjVDOS43MDI2MiAxNC4xMjA0IDkuMzczMzggMTMuMzI1NSA5LjM3MzM4IDEyLjQ5NjdDOS4zNzMzOCAxMS42Njc5IDkuNzAyNjIgMTAuODczMSAxMC4yODg3IDEwLjI4N0MxMC44NzQ3IDkuNzAwOTggMTEuNjY5NiA5LjM3MTc0IDEyLjQ5ODQgOS4zNzE3NE0xNy45NjcxIDUuNzI1OTFDMTcuNjIxOCA1LjcyNTkxIDE3LjI5MDYgNS44NjMwOSAxNy4wNDY0IDYuMTA3MjhDMTYuODAyMiA2LjM1MTQ3IDE2LjY2NSA2LjY4MjY2IDE2LjY2NSA3LjAyNzk5QzE2LjY2NSA3LjM3MzMzIDE2LjgwMjIgNy43MDQ1MiAxNy4wNDY0IDcuOTQ4NzFDMTcuMjkwNiA4LjE5Mjg5IDE3LjYyMTggOC4zMzAwOCAxNy45NjcxIDguMzMwMDhDMTguMzEyNSA4LjMzMDA4IDE4LjY0MzcgOC4xOTI4OSAxOC44ODc4IDcuOTQ4NzFDMTkuMTMyIDcuNzA0NTIgMTkuMjY5MiA3LjM3MzMzIDE5LjI2OTIgNy4wMjc5OUMxOS4yNjkyIDYuNjgyNjYgMTkuMTMyIDYuMzUxNDcgMTguODg3OCA2LjEwNzI4QzE4LjY0MzcgNS44NjMwOSAxOC4zMTI1IDUuNzI1OTEgMTcuOTY3MSA1LjcyNTkxWiIgZmlsbD0iI2ZmZiI+PC9wYXRoPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "modal-icon-icon-4": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzFyZW1dIHctWzFyZW1dIGhvdmVyOnRleHQtYWNjZW50IiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI1IiBoZWlnaHQ9IjI1IiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfMTI5OV8xMTMwMCkiIGZpbGwtb3BhY2l0eT0iMC4wMiI+PC9yZWN0Pgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTEuNSAzLjMzOEMxLjUgMi44NTA1MyAxLjY5MzY1IDIuMzgzMDMgMi4wMzgzNCAyLjAzODM0QzIuMzgzMDMgMS42OTM2NSAyLjg1MDUzIDEuNSAzLjMzOCAxLjVIMjEuNjZDMjEuOTAxNiAxLjQ5OTYxIDIyLjE0MDkgMS41NDY4NyAyMi4zNjQxIDEuNjM5MDdDMjIuNTg3NCAxLjczMTI3IDIyLjc5MDMgMS44NjY2MSAyMi45NjEyIDIuMDM3MzRDMjMuMTMyMiAyLjIwODA3IDIzLjI2NzcgMi40MTA4MyAyMy4zNjAyIDIuNjM0MDFDMjMuNDUyNiAyLjg1NzIgMjMuNTAwMSAzLjA5NjQzIDIzLjUgMy4zMzhWMjEuNjZDMjMuNTAwMyAyMS45MDE2IDIzLjQ1MjkgMjIuMTQwOSAyMy4zNjA2IDIyLjM2NDJDMjMuMjY4MyAyMi41ODc1IDIzLjEzMjggMjIuNzkwNCAyMi45NjIgMjIuOTYxM0MyMi43OTEyIDIzLjEzMjIgMjIuNTg4NCAyMy4yNjc4IDIyLjM2NTEgMjMuMzYwMkMyMi4xNDE5IDIzLjQ1MjYgMjEuOTAyNiAyMy41MDAxIDIxLjY2MSAyMy41SDMuMzM4QzMuMDk2NTUgMjMuNSAyLjg1NzQ2IDIzLjQ1MjQgMi42MzQ0IDIzLjM2QzIuNDExMzQgMjMuMjY3NiAyLjIwODY3IDIzLjEzMjEgMi4wMzc5OCAyMi45NjEzQzEuODY3MyAyMi43OTA1IDEuNzMxOTMgMjIuNTg3OCAxLjYzOTYyIDIyLjM2NDdDMS41NDczMSAyMi4xNDE2IDEuNDk5ODcgMjEuOTAyNSAxLjUgMjEuNjYxVjMuMzM4Wk0xMC4yMDggOS44ODhIMTMuMTg3VjExLjM4NEMxMy42MTcgMTAuNTI0IDE0LjcxNyA5Ljc1IDE2LjM3IDkuNzVDMTkuNTM5IDkuNzUgMjAuMjkgMTEuNDYzIDIwLjI5IDE0LjYwNlYyMC40MjhIMTcuMDgzVjE1LjMyMkMxNy4wODMgMTMuNTMyIDE2LjY1MyAxMi41MjIgMTUuNTYxIDEyLjUyMkMxNC4wNDYgMTIuNTIyIDEzLjQxNiAxMy42MTEgMTMuNDE2IDE1LjMyMlYyMC40MjhIMTAuMjA4VjkuODg4Wk00LjcwOCAyMC4yOTFINy45MTZWOS43NUg0LjcwOFYyMC4yOVYyMC4yOTFaTTguMzc1IDYuMzEyQzguMzgxMDUgNi41ODY2NyA4LjMzMjE3IDYuODU5NzkgOC4yMzEyNCA3LjExNTMyQzguMTMwMzEgNy4zNzA4NCA3Ljk3OTM1IDcuNjAzNjQgNy43ODcyMyA3LjgwMDAzQzcuNTk1MTEgNy45OTY0MyA3LjM2NTcgOC4xNTI0OCA3LjExMjQ2IDguMjU5MDFDNi44NTkyMSA4LjM2NTU0IDYuNTg3MjQgOC40MjA0MiA2LjMxMjUgOC40MjA0MkM2LjAzNzc2IDguNDIwNDIgNS43NjU3OSA4LjM2NTU0IDUuNTEyNTUgOC4yNTkwMUM1LjI1OTMgOC4xNTI0OCA1LjAyOTg5IDcuOTk2NDMgNC44Mzc3NyA3LjgwMDAzQzQuNjQ1NjUgNy42MDM2NCA0LjQ5NDY5IDcuMzcwODQgNC4zOTM3NiA3LjExNTMyQzQuMjkyODMgNi44NTk3OSA0LjI0Mzk1IDYuNTg2NjcgNC4yNSA2LjMxMkM0LjI2MTg3IDUuNzcyODYgNC40ODQzOSA1LjI1OTc5IDQuODY5ODkgNC44ODI2OUM1LjI1NTM5IDQuNTA1NTggNS43NzMyMiA0LjI5NDQyIDYuMzEyNSA0LjI5NDQyQzYuODUxNzggNC4yOTQ0MiA3LjM2OTYxIDQuNTA1NTggNy43NTUxMiA0Ljg4MjY5QzguMTQwNjIgNS4yNTk3OSA4LjM2MzEzIDUuNzcyODYgOC4zNzUgNi4zMTJWNi4zMTJaIiBmaWxsPSIjRjlGQkZGIj48L3BhdGg+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MF9saW5lYXJfMTI5OV8xMTMwMCIgeDE9IjEyLjUiIHkxPSIwIiB4Mj0iMTIuNSIgeTI9IjI1IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IndoaXRlIj48L3N0b3A+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0id2hpdGUiIHN0b3Atb3BhY2l0eT0iMCI+PC9zdG9wPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjwvc3ZnPg==",
+      "altText": ""
+    },
+    "nav-a-propos-href": "https://folex-astro.pages.dev/about/",
+    "nav-span-services": "Services",
+    "footer-icon-icon-2": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzEuMzc1cmVtXSB3LVsxLjM3NXJlbV0gaG92ZXI6c2NhbGUtMTEwIiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8Zz4KICAgIDxwYXRoIGQ9Ik0xOS42ODc1IDEuMTcxODhIMjMuNTIxNEwxNS4xNDY0IDEwLjc2ODNMMjUgMjMuODI5SDE3LjI4NTdMMTEuMjM5MyAxNS45MDk0TDQuMzI4NTcgMjMuODI5SDAuNDkxMDcxTDkuNDQ4MjEgMTMuNTYxMkwwIDEuMTczNjZINy45MTA3MUwxMy4zNjc5IDguNDExMTZMMTkuNjg3NSAxLjE3MTg4Wk0xOC4zMzkzIDIxLjUyOUgyMC40NjQzTDYuNzUgMy4zNTIyM0g0LjQ3MTQzTDE4LjMzOTMgMjEuNTI5WiIgZmlsbD0iI2ZmZiI+PC9wYXRoPgogIDwvZz4KPC9zdmc+",
+      "altText": ""
+    },
+    "footer-icon-icon-3": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzEuMzc1cmVtXSB3LVsxLjM3NXJlbV0gaG92ZXI6c2NhbGUtMTEwIiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCBkPSJNMTMuNTY4MiAyLjA4MDA4QzE0Ljc0IDIuMDgzMiAxNS4zMzQ4IDIuMDg5NDUgMTUuODQ4NCAyLjEwNDA0TDE2LjA1MDUgMi4xMTEzM0MxNi4yODM4IDIuMTE5NjYgMTYuNTE0IDIuMTMwMDggMTYuNzkyMSAyLjE0MjU4QzE3LjkwMDUgMi4xOTQ2NiAxOC42NTY3IDIuMzY5NjYgMTkuMzIwMyAyLjYyNjk1QzIwLjAwNzggMi44OTE1NCAyMC41ODY5IDMuMjQ5ODcgMjEuMTY2MSAzLjgyNzk5QzIxLjY5NiA0LjM0ODU1IDIyLjEwNTkgNC45Nzg0OSAyMi4zNjcxIDUuNjczODNDMjIuNjI0NCA2LjMzNzM3IDIyLjc5OTQgNy4wOTM2MiAyMi44NTE1IDguMjAyOTlDMjIuODY0IDguNDgwMDggMjIuODc0NCA4LjcxMDI5IDIyLjg4MjggOC45NDQ2NkwyMi44ODkgOS4xNDY3NEMyMi45MDQ2IDkuNjU5MjQgMjIuOTEwOSAxMC4yNTQgMjIuOTEzIDExLjQyNTlMMjIuOTE0IDEyLjIwM1YxMy41Njc2QzIyLjkxNjUgMTQuMzI3NCAyMi45MDg2IDE1LjA4NzIgMjIuODkgMTUuODQ2N0wyMi44ODM4IDE2LjA0ODhDMjIuODc1NSAxNi4yODMyIDIyLjg2NSAxNi41MTM0IDIyLjg1MjUgMTYuNzkwNUMyMi44MDA1IDE3Ljg5OTkgMjIuNjIzNCAxOC42NTUxIDIyLjM2NzEgMTkuMzE5N0MyMi4xMDU5IDIwLjAxNSAyMS42OTYgMjAuNjQ0OSAyMS4xNjYxIDIxLjE2NTVDMjAuNjQ1NSAyMS42OTU0IDIwLjAxNTYgMjIuMTA1MyAxOS4zMjAzIDIyLjM2NjVDMTguNjU2NyAyMi42MjM4IDE3LjkwMDUgMjIuNzk4OCAxNi43OTIxIDIyLjg1MDlMMTYuMDUwNSAyMi44ODIyTDE1Ljg0ODQgMjIuODg4NEMxNS4zMzQ4IDIyLjkwMyAxNC43NCAyMi45MTAzIDEzLjU2ODIgMjIuOTEyNEwxMi43OTExIDIyLjkxMzRIMTEuNDI3NUMxMC42Njc0IDIyLjkxNjEgOS45MDcyNiAyMi45MDgxIDkuMTQ3MzQgMjIuODg5NUw4Ljk0NTI1IDIyLjg4MzJDOC42OTc5NyAyMi44NzM4IDguNDUwNzUgMjIuODYzMSA4LjIwMzU5IDIyLjg1MDlDNy4wOTUyNSAyMi43OTg4IDYuMzM5IDIyLjYyMzggNS42NzQ0MiAyMi4zNjY1QzQuOTc5NDUgMjIuMTA1MSA0LjM0OTg4IDIxLjY5NTMgMy44Mjk2MyAyMS4xNjU1QzMuMjk5MzYgMjAuNjQ1IDIuODg5MTIgMjAuMDE1MSAyLjYyNzU1IDE5LjMxOTdDMi4zNzAyNSAxOC42NTYxIDIuMTk1MjUgMTcuODk5OSAyLjE0MzE3IDE2Ljc5MDVMMi4xMTE5MiAxNi4wNDg4TDIuMTA2NzEgMTUuODQ2N0MyLjA4NzUxIDE1LjA4NzIgMi4wNzg4MyAxNC4zMjc0IDIuMDgwNjcgMTMuNTY3NlYxMS40MjU5QzIuMDc3NzkgMTAuNjY2MSAyLjA4NTQzIDkuOTA2MzIgMi4xMDM1OSA5LjE0Njc0TDIuMTEwODggOC45NDQ2NkMyLjExOTIxIDguNzEwMjkgMi4xMjk2MyA4LjQ4MDA4IDIuMTQyMTMgOC4yMDI5OUMyLjE5NDIxIDcuMDkzNjIgMi4zNjkyMSA2LjMzODQxIDIuNjI2NSA1LjY3MzgzQzIuODg4NjkgNC45NzgyIDMuMjk5NjUgNC4zNDgyNCAzLjgzMDY3IDMuODI3OTlDNC4zNTA2MiAzLjI5ODM2IDQuOTc5ODIgMi44ODg0OSA1LjY3NDQyIDIuNjI2OTVDNi4zMzkgMi4zNjk2NiA3LjA5NDIxIDIuMTk0NjYgOC4yMDM1OSAyLjE0MjU4QzguNDgwNjcgMi4xMzAwOCA4LjcxMTkyIDIuMTE5NjYgOC45NDUyNSAyLjExMTMzTDkuMTQ3MzQgMi4xMDUwOEM5LjkwNjkxIDIuMDg2NTcgMTAuNjY2NyAyLjA3ODU4IDExLjQyNjUgMi4wODExMkwxMy41NjgyIDIuMDgwMDhaTTEyLjQ5NzMgNy4yODg0MUMxMS4xMTYgNy4yODg0MSA5Ljc5MTI0IDcuODM3MTQgOC44MTQ0OSA4LjgxMzlDNy44Mzc3NCA5Ljc5MDY1IDcuMjg5IDExLjExNTQgNy4yODkgMTIuNDk2N0M3LjI4OSAxMy44NzgxIDcuODM3NzQgMTUuMjAyOCA4LjgxNDQ5IDE2LjE3OTZDOS43OTEyNCAxNy4xNTYzIDExLjExNiAxNy43MDUxIDEyLjQ5NzMgMTcuNzA1MUMxMy44Nzg3IDE3LjcwNTEgMTUuMjAzNCAxNy4xNTYzIDE2LjE4MDIgMTYuMTc5NkMxNy4xNTY5IDE1LjIwMjggMTcuNzA1NyAxMy44NzgxIDE3LjcwNTcgMTIuNDk2N0MxNy43MDU3IDExLjExNTQgMTcuMTU2OSA5Ljc5MDY1IDE2LjE4MDIgOC44MTM5QzE1LjIwMzQgNy44MzcxNCAxMy44Nzg3IDcuMjg4NDEgMTIuNDk3MyA3LjI4ODQxWk0xMi40OTczIDkuMzcxNzRDMTIuOTA3NyA5LjM3MTY4IDEzLjMxNDEgOS40NTI0NCAxMy42OTMzIDkuNjA5NDJDMTQuMDcyNCA5Ljc2NjQgMTQuNDE3IDkuOTk2NTMgMTQuNzA3MiAxMC4yODY3QzE0Ljk5NzQgMTAuNTc2OCAxNS4yMjc3IDEwLjkyMTMgMTUuMzg0OCAxMS4zMDA0QzE1LjU0MTkgMTEuNjc5NSAxNS42MjI4IDEyLjA4NTggMTUuNjIyOSAxMi40OTYyQzE1LjYyMjkgMTIuOTA2NiAxNS41NDIyIDEzLjMxMyAxNS4zODUyIDEzLjY5MjFDMTUuMjI4MiAxNC4wNzEzIDE0Ljk5ODEgMTQuNDE1OSAxNC43MDc5IDE0LjcwNjFDMTQuNDE3OCAxNC45OTYzIDE0LjA3MzMgMTUuMjI2NiAxMy42OTQyIDE1LjM4MzdDMTMuMzE1MSAxNS41NDA4IDEyLjkwODggMTUuNjIxNyAxMi40OTg0IDE1LjYyMTdDMTEuNjY5NiAxNS42MjE3IDEwLjg3NDcgMTUuMjkyNSAxMC4yODg3IDE0LjcwNjVDOS43MDI2MiAxNC4xMjA0IDkuMzczMzggMTMuMzI1NSA5LjM3MzM4IDEyLjQ5NjdDOS4zNzMzOCAxMS42Njc5IDkuNzAyNjIgMTAuODczMSAxMC4yODg3IDEwLjI4N0MxMC44NzQ3IDkuNzAwOTggMTEuNjY5NiA5LjM3MTc0IDEyLjQ5ODQgOS4zNzE3NE0xNy45NjcxIDUuNzI1OTFDMTcuNjIxOCA1LjcyNTkxIDE3LjI5MDYgNS44NjMwOSAxNy4wNDY0IDYuMTA3MjhDMTYuODAyMiA2LjM1MTQ3IDE2LjY2NSA2LjY4MjY2IDE2LjY2NSA3LjAyNzk5QzE2LjY2NSA3LjM3MzMzIDE2LjgwMjIgNy43MDQ1MiAxNy4wNDY0IDcuOTQ4NzFDMTcuMjkwNiA4LjE5Mjg5IDE3LjYyMTggOC4zMzAwOCAxNy45NjcxIDguMzMwMDhDMTguMzEyNSA4LjMzMDA4IDE4LjY0MzcgOC4xOTI4OSAxOC44ODc4IDcuOTQ4NzFDMTkuMTMyIDcuNzA0NTIgMTkuMjY5MiA3LjM3MzMzIDE5LjI2OTIgNy4wMjc5OUMxOS4yNjkyIDYuNjgyNjYgMTkuMTMyIDYuMzUxNDcgMTguODg3OCA2LjEwNzI4QzE4LjY0MzcgNS44NjMwOSAxOC4zMTI1IDUuNzI1OTEgMTcuOTY3MSA1LjcyNTkxWiIgZmlsbD0iI2ZmZiI+PC9wYXRoPgo8L3N2Zz4=",
+      "altText": ""
+    },
+    "footer-icon-icon-4": {
+      "url": "data:image/svg+xml;base64,PHN2ZyBkYXRhLWljb249InRydWUiIGNsYXNzPSJoYXMtaW5oZXJpdGVkLWNvbG9ycyByZWxhdGl2ZSB6LTEwIHRyYW5zaXRpb24gZHVyYXRpb24tMzAwIGgtWzEuMzc1cmVtXSB3LVsxLjM3NXJlbV0gaG92ZXI6c2NhbGUtMTEwIiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI1IiBoZWlnaHQ9IjI1IiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfMTI5OV8xMTMwMCkiIGZpbGwtb3BhY2l0eT0iMC4wMiI+PC9yZWN0Pgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTEuNSAzLjMzOEMxLjUgMi44NTA1MyAxLjY5MzY1IDIuMzgzMDMgMi4wMzgzNCAyLjAzODM0QzIuMzgzMDMgMS42OTM2NSAyLjg1MDUzIDEuNSAzLjMzOCAxLjVIMjEuNjZDMjEuOTAxNiAxLjQ5OTYxIDIyLjE0MDkgMS41NDY4NyAyMi4zNjQxIDEuNjM5MDdDMjIuNTg3NCAxLjczMTI3IDIyLjc5MDMgMS44NjY2MSAyMi45NjEyIDIuMDM3MzRDMjMuMTMyMiAyLjIwODA3IDIzLjI2NzcgMi40MTA4MyAyMy4zNjAyIDIuNjM0MDFDMjMuNDUyNiAyLjg1NzIgMjMuNTAwMSAzLjA5NjQzIDIzLjUgMy4zMzhWMjEuNjZDMjMuNTAwMyAyMS45MDE2IDIzLjQ1MjkgMjIuMTQwOSAyMy4zNjA2IDIyLjM2NDJDMjMuMjY4MyAyMi41ODc1IDIzLjEzMjggMjIuNzkwNCAyMi45NjIgMjIuOTYxM0MyMi43OTEyIDIzLjEzMjIgMjIuNTg4NCAyMy4yNjc4IDIyLjM2NTEgMjMuMzYwMkMyMi4xNDE5IDIzLjQ1MjYgMjEuOTAyNiAyMy41MDAxIDIxLjY2MSAyMy41SDMuMzM4QzMuMDk2NTUgMjMuNSAyLjg1NzQ2IDIzLjQ1MjQgMi42MzQ0IDIzLjM2QzIuNDExMzQgMjMuMjY3NiAyLjIwODY3IDIzLjEzMjEgMi4wMzc5OCAyMi45NjEzQzEuODY3MyAyMi43OTA1IDEuNzMxOTMgMjIuNTg3OCAxLjYzOTYyIDIyLjM2NDdDMS41NDczMSAyMi4xNDE2IDEuNDk5ODcgMjEuOTAyNSAxLjUgMjEuNjYxVjMuMzM4Wk0xMC4yMDggOS44ODhIMTMuMTg3VjExLjM4NEMxMy42MTcgMTAuNTI0IDE0LjcxNyA5Ljc1IDE2LjM3IDkuNzVDMTkuNTM5IDkuNzUgMjAuMjkgMTEuNDYzIDIwLjI5IDE0LjYwNlYyMC40MjhIMTcuMDgzVjE1LjMyMkMxNy4wODMgMTMuNTMyIDE2LjY1MyAxMi41MjIgMTUuNTYxIDEyLjUyMkMxNC4wNDYgMTIuNTIyIDEzLjQxNiAxMy42MTEgMTMuNDE2IDE1LjMyMlYyMC40MjhIMTAuMjA4VjkuODg4Wk00LjcwOCAyMC4yOTFINy45MTZWOS43NUg0LjcwOFYyMC4yOVYyMC4yOTFaTTguMzc1IDYuMzEyQzguMzgxMDUgNi41ODY2NyA4LjMzMjE3IDYuODU5NzkgOC4yMzEyNCA3LjExNTMyQzguMTMwMzEgNy4zNzA4NCA3Ljk3OTM1IDcuNjAzNjQgNy43ODcyMyA3LjgwMDAzQzcuNTk1MTEgNy45OTY0MyA3LjM2NTcgOC4xNTI0OCA3LjExMjQ2IDguMjU5MDFDNi44NTkyMSA4LjM2NTU0IDYuNTg3MjQgOC40MjA0MiA2LjMxMjUgOC40MjA0MkM2LjAzNzc2IDguNDIwNDIgNS43NjU3OSA4LjM2NTU0IDUuNTEyNTUgOC4yNTkwMUM1LjI1OTMgOC4xNTI0OCA1LjAyOTg5IDcuOTk2NDMgNC44Mzc3NyA3LjgwMDAzQzQuNjQ1NjUgNy42MDM2NCA0LjQ5NDY5IDcuMzcwODQgNC4zOTM3NiA3LjExNTMyQzQuMjkyODMgNi44NTk3OSA0LjI0Mzk1IDYuNTg2NjcgNC4yNSA2LjMxMkM0LjI2MTg3IDUuNzcyODYgNC40ODQzOSA1LjI1OTc5IDQuODY5ODkgNC44ODI2OUM1LjI1NTM5IDQuNTA1NTggNS43NzMyMiA0LjI5NDQyIDYuMzEyNSA0LjI5NDQyQzYuODUxNzggNC4yOTQ0MiA3LjM2OTYxIDQuNTA1NTggNy43NTUxMiA0Ljg4MjY5QzguMTQwNjIgNS4yNTk3OSA4LjM2MzEzIDUuNzcyODYgOC4zNzUgNi4zMTJWNi4zMTJaIiBmaWxsPSIjRjlGQkZGIj48L3BhdGg+CjxkZWZzPgo8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MF9saW5lYXJfMTI5OV8xMTMwMCIgeDE9IjEyLjUiIHkxPSIwIiB4Mj0iMTIuNSIgeTI9IjI1IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IndoaXRlIj48L3N0b3A+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0id2hpdGUiIHN0b3Atb3BhY2l0eT0iMCI+PC9zdG9wPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjwvc3ZnPg==",
+      "altText": ""
+    },
+    "modal-span-twitter": "twitter",
+    "nav-a-english-href": "/terms-conditions/",
+    "nav-group-grille-2": {
+      "repeatable": [
+        {
+          "_id": "qgO661laTG",
+          "a-grille": "Grille",
+          "a-grille-href": "https://folex-astro.pages.dev/blog/"
+        },
+        {
+          "_id": "md27Th3KM-",
+          "a-grille": "Cr atif",
+          "a-grille-href": "https://folex-astro.pages.dev/blog/creative/"
+        },
+        {
+          "_id": "dbdgDm6r8v",
+          "a-grille": "Simple",
+          "a-grille-href": "https://folex-astro.pages.dev/blog/custom-blog-slug/"
+        }
+      ]
+    },
+    "nav-group-mosa-que": {
+      "repeatable": [
+        {
+          "_id": "nCkqzaPToj",
+          "a-mosa-que": "Mosa que",
+          "a-mosa-que-href": "https://folex-astro.pages.dev/portfolio/"
+        },
+        {
+          "_id": "jiMWQhGIUf",
+          "a-mosa-que": "Galerie",
+          "a-mosa-que-href": "https://folex-astro.pages.dev/portfolio/gallery/"
+        },
+        {
+          "_id": "l6EvcBJvkX",
+          "a-mosa-que": "Diapositive",
+          "a-mosa-que-href": "https://folex-astro.pages.dev/portfolio/slider/"
+        },
+        {
+          "_id": "N8mlHyGPQf",
+          "a-mosa-que": "Largeur",
+          "a-mosa-que-href": "https://folex-astro.pages.dev/portfolio/full-width/"
+        },
+        {
+          "_id": "IAPHTvuso8",
+          "a-mosa-que": "Simple",
+          "a-mosa-que-href": "https://folex-astro.pages.dev/portfolio/custom-portfolio-slug/"
+        }
+      ]
+    },
+    "modal-div-offcanvas": "Offcanvas",
+    "modal-span-facebook": "facebook",
+    "modal-span-linkedin": "linkedin",
+    "conditions-li-others": {
+      "html": "others",
+      "value": [
+        {
+          "_key": "lQwAoo7cFMze",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Jh828qNs3XBO",
+              "text": "others",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "fixed-a-download-now": {
+      "href": "https://getastrothemes.com/astro-themes/folex-lite/",
+      "label": "Download Now"
+    },
+    "modal-a-twitter-aria": "twitter",
+    "modal-a-twitter-href": "https://twitter.com",
+    "modal-span-instagram": "instagram",
+    "nav-a-l-mentsnouveau": {
+      "html": "<p>l ments<span class=\"badge badge-accent\">NOUVEAU</span></p>",
+      "value": [
+        {
+          "_key": "eLfrUYDcZ7lo",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "FwDQlF9SrBFU",
+              "text": "l ments",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "n1LjtP5TBfpM",
+              "text": "NOUVEAU",
+              "_type": "span",
+              "marks": [
+                "MKd8w8qRsfvD"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "MKd8w8qRsfvD",
+              "_type": "styled",
+              "className": "badge badge-accent"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-button-menu-aria": "Menu",
+    "modal-a-1-800-123-654": "+1 800 123 654 987",
+    "modal-a-facebook-aria": "facebook",
+    "modal-a-facebook-href": "https://www.facebook.com",
+    "modal-a-linkedin-aria": "linkedin",
+    "modal-a-linkedin-href": "https://www.linkedin.com",
+    "modal-a-instagram-aria": "instagram",
+    "modal-a-instagram-href": "https://www.instagram.com",
+    "nav-group-tarification": {
+      "repeatable": [
+        {
+          "_id": "DOXxz9cANt",
+          "a-tarification": "Tarification",
+          "a-tarification-href": "https://folex-astro.pages.dev/pricing/"
+        },
+        {
+          "_id": "tciQgX7mMd",
+          "a-tarification": "quipe",
+          "a-tarification-href": "https://folex-astro.pages.dev/team/"
+        },
+        {
+          "_id": "cVDJnvqxXU",
+          "a-tarification": "quipe simple",
+          "a-tarification-href": "https://folex-astro.pages.dev/team/daniyel-karlos/"
+        },
+        {
+          "_id": "18Ve9gX0D0",
+          "a-tarification": "FAQ",
+          "a-tarification-href": "https://folex-astro.pages.dev/faq/"
+        },
+        {
+          "_id": "QP6ypUJ_BR",
+          "a-tarification": "Contact",
+          "a-tarification-href": "https://folex-astro.pages.dev/contact/"
+        },
+        {
+          "_id": "Rgt5CUfHWS",
+          "a-tarification": "Conditions de vente",
+          "a-tarification-href": "https://folex-astro.pages.dev/terms-conditions/"
+        },
+        {
+          "_id": "vHT1vwlMgJ",
+          "a-tarification": "404",
+          "a-tarification-href": "https://folex-astro.pages.dev/404/"
+        }
+      ]
+    },
+    "fixed-a-buy-pro-version": {
+      "href": "https://getastrothemes.com/astro-themes/folex/",
+      "label": "Buy PRO Version"
+    },
+    "nav-a-agence-de-dgratuit": {
+      "html": "<p>Agence de d<span class=\"badge badge-success\">GRATUIT</span></p>",
+      "value": [
+        {
+          "_key": "lUkCvctVgiGT",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "pUKhF61atXQP",
+              "text": "Agence de d",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "BE73HLCBtW51",
+              "text": "GRATUIT",
+              "_type": "span",
+              "marks": [
+                "LMRBD2Ukj71X"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "LMRBD2Ukj71X",
+              "_type": "styled",
+              "className": "badge badge-success"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-a-l-mentsnouveau-href": "https://folex-astro.pages.dev/elements/",
+    "nav-group-agence-digitale": {
+      "repeatable": [
+        {
+          "_id": "bh8LB2Vm1r",
+          "a-agence-digitale": "Agence digitale",
+          "a-agence-digitale-href": "https://folex-astro.pages.dev/"
+        },
+        {
+          "_id": "FwN9zJWmjA",
+          "a-agence-digitale": "Agence cr atrice",
+          "a-agence-digitale-href": "https://folex-astro.pages.dev/creative-agency/"
+        },
+        {
+          "_id": "u0QMW3hDZr",
+          "a-agence-digitale": "Portfolio personnel",
+          "a-agence-digitale-href": "https://folex-astro.pages.dev/personal-portfolio/"
+        }
+      ]
+    },
+    "modal-a-1-800-123-654-href": "tel:+1800123654987",
+    "modal-a-discutons-ensemble": "Discutons ensemble",
+    "modal-a-folexagencymailcom": "folex.agency@mail.com",
+    "nav-img-brand-logo-of-folex": {
+      "id": "7fa2f41a-d326-4a38-95f0-61a75af424f5",
+      "url": "https://cdn.bettercms.ai/media/7fa2f41a-d326-4a38-95f0-61a75af424f5/logo.svg?v=1",
+      "name": "logo.svg",
+      "altText": "Brand logo of folex"
+    },
+    "nav-img-brand-logo-of-folex-2": {
+      "id": "d31a3dfd-04ab-4f62-9a73-28e51a4d1702",
+      "url": "https://cdn.bettercms.ai/media/d31a3dfd-04ab-4f62-9a73-28e51a4d1702/logo-light.svg?v=1",
+      "name": "logo-light.svg",
+      "altText": "Brand logo of folex"
+    },
+    "footer-h2-travaillons-ensemble": "Travaillons Ensemble",
+    "modal-p-nous-sommes-une-agence": {
+      "html": "Nous sommes une agence numérique qui aide les entreprises à créer des expériences immersives.",
+      "value": [
+        {
+          "_key": "gsRrrCEOyyqy",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "mNKKajK4ZPrd",
+              "text": "Nous sommes une agence numérique qui aide les entreprises à créer des expériences immersives.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "nav-a-brand-logo-of-folex-href": "/fr/",
+    "footer-p-nous-sommes-une-agence": {
+      "html": "Nous sommes une agence digitale qui aide les entreprises à créer des expériences utilisateur immersives et engageantes",
+      "value": [
+        {
+          "_key": "rzlLpJNq473u",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "OcHEVwYm1e6u",
+              "text": "Nous sommes une agence digitale qui aide les entreprises à créer des expériences utilisateur immersives et engageantes",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "modal-a-folexagencymailcom-href": "mailto:folex.agency@mail.com",
+    "modal-address-27-division-st-new": {
+      "html": "27 Division St, New York,<br/>NY 10002, USA",
+      "value": [
+        {
+          "_key": "qqTwgzYReWgA",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "g7l6dRbIyDrG",
+              "text": "27 Division St, New York,",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "LMjnNsrPeebS",
+              "text": "\n",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "jYCrhuYbBqGs",
+              "text": "NY 10002, USA",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "footer-li-ralis-avec-getastrothemes": {
+      "html": "<p>Réalisé avec <a href=\"https://getastrothemes.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Getastrothemes</a></p>",
+      "value": [
+        {
+          "_key": "ErMpgVswmMGd",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "A2gB1t1RCi59",
+              "text": "Réalisé avec ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "jLewtm0Ji2bb",
+              "text": "Getastrothemes",
+              "_type": "span",
+              "marks": [
+                "NAbrsjN57dX2"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "rel": "noopener",
+              "_key": "NAbrsjN57dX2",
+              "href": "https://getastrothemes.com/",
+              "_type": "link",
+              "target": "_blank"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "conditions-h1-conditions-dutilisation": "Conditions d'utilisation",
+    "footer-span-droits-dauteur-2026-folex": "Droits d’auteur © 2026 Folex",
+    "conditions-body-effective-date-july-2022": {
+      "html": "<p><strong>Effective Date:</strong> July, 2022</p><p>Welcome to Folex (“we,” “our,” or “us”). By accessing or using our website, <a href=\"https://www.folex.com\">https://www.folex.com</a> (“Website”), you agree to comply with and be bound by the following Terms and Conditions (“Terms”). If you do not agree with these Terms, please do not use our Website.</p><h3>Acceptance of Terms</h3><p>By accessing or using the Website, you confirm that you are at least 18 years old or have the legal consent of a parent or guardian. Your continued use of the Website constitutes your agreement to these Terms.</p><h3>Use of the Website</h3><p>You agree to use the Website only for lawful purposes and in a manner that does not infringe on the rights of others or restrict their use of the Website. Prohibited uses include but are not limited to:</p><ul><li>Engaging in any unlawful activity.</li><li>Attempting to gain unauthorized access to the Website or its servers.</li><li>Introducing harmful software or code, such as viruses or malware.</li><li>Misrepresenting your identity or affiliations.</li></ul><h3>User Accounts</h3><p>If you create an account on our Website, you are responsible for maintaining the confidentiality of your login credentials. You agree to notify us immediately of any unauthorized use of your account. We reserve the right to terminate accounts that violate these Terms.</p><h3>Intellectual Property</h3><p>All content on the Website, including but not limited to text, images, logos, and software, is the property of Folex or its licensors and is protected by copyright, trademark, and other intellectual property laws. You may not reproduce, distribute, or modify any content without prior written consent from Folex.</p><h3>Purchases and Payments</h3><p>All purchases made on the Website are subject to our pricing and payment terms. You agree to provide accurate payment information and authorize us to charge your payment method for the agreed-upon amounts. Refunds, if applicable, will be processed according to our Refund Policy.</p><h3>Disclaimer of Warranties</h3><p>The Website and its content are provided “as is” without warranties of any kind, either express or implied. We do not guarantee that the Website will be error-free, secure, or available at all times.</p><h3>Limitation of Liability</h3><p>To the fullest extent permitted by law, Folex shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the Website or inability to access it. Our total liability for any claims related to the Website shall not exceed the amount paid by you, if any, to Folex.</p><h3>Termination</h3><p>We reserve the right to suspend or terminate your access to the Website at our sole discretion, without notice, if we believe you have violated these Terms or any applicable law.</p><h3>Third-Party Links</h3><p>Our Website may contain links to third-party websites. We are not responsible for the content or practices of these websites. Your use of third-party sites is at your own risk.</p><h3>Governing Law</h3><p>These Terms are governed by and construed in accordance with the laws of the State of Imaginary, USA, without regard to its conflict of law principles. Any disputes arising under these Terms shall be resolved in the courts located in Imaginary City, USA.</p><h3>Changes to Terms</h3><p>We reserve the right to update or modify these Terms at any time without prior notice. Any changes will be effective immediately upon posting on this page. Your continued use of the Website constitutes acceptance of the revised Terms.</p><h3>Contact Us</h3><p>If you have any questions or concerns about these Terms, please contact us at:</p><p>Folex</p><p>Email: <a href=\"mailto:support@folex.com\">support@folex.com</a><br/>Address: 123 Folex Lane, Imaginary City, IC 12345, USA</p><p>Thank you for using Folex!</p>",
+      "value": [
+        {
+          "_key": "2vBOi4yUW2vy",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "yfvqx6d3QLeT",
+              "text": "Effective Date:",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "P54kDtutO5Zu",
+              "text": " July, 2022",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "OrTKqE4ctYXJ",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "PEbIm7cEjZY7",
+              "text": "Welcome to Folex (“we,” “our,” or “us”). By accessing or using our website, ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "04qvSq1VpreI",
+              "text": "https://www.folex.com",
+              "_type": "span",
+              "marks": [
+                "q57Ga4LuM1l0"
+              ]
+            },
+            {
+              "_key": "Vg0dH47oGART",
+              "text": " (“Website”), you agree to comply with and be bound by the following Terms and Conditions (“Terms”). If you do not agree with these Terms, please do not use our Website.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "q57Ga4LuM1l0",
+              "href": "https://www.folex.com",
+              "_type": "link"
+            }
+          ]
+        },
+        {
+          "_key": "BWsIYIxWfHiM",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "jzuKDdFj6W8H",
+              "text": "Acceptance of Terms",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "6k3RDKksStxV",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "CFOQ9ROzMB0Q",
+              "text": "By accessing or using the Website, you confirm that you are at least 18 years old or have the legal consent of a parent or guardian. Your continued use of the Website constitutes your agreement to these Terms.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "4nOvW6sElIxf",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "PY5eVkgxbBSr",
+              "text": "Use of the Website",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "jywYNXczB2j7",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "vHrkeT6xMKKY",
+              "text": "You agree to use the Website only for lawful purposes and in a manner that does not infringe on the rights of others or restrict their use of the Website. Prohibited uses include but are not limited to:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "kTb5VblM8YNH",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "WjSEmZb4jIlY",
+              "text": "Engaging in any unlawful activity.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "t76Qx8jnj4c0",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "vHQXLmGjaSJv",
+              "text": "Attempting to gain unauthorized access to the Website or its servers.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "OBLmz1Ga6ZIC",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "tXJgr3GK6tiS",
+              "text": "Introducing harmful software or code, such as viruses or malware.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "lZlV1yX2NgoG",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "xo13bd6qMTL0",
+              "text": "Misrepresenting your identity or affiliations.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "tC6uLOEKg0GK",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "BExTjzh08o4t",
+              "text": "User Accounts",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "tdJRsFGkVPAC",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "3Cgu4iXJ9a7E",
+              "text": "If you create an account on our Website, you are responsible for maintaining the confidentiality of your login credentials. You agree to notify us immediately of any unauthorized use of your account. We reserve the right to terminate accounts that violate these Terms.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "4NI396gtWT4v",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "zHCf47E97Dra",
+              "text": "Intellectual Property",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "jTdWAKm5alG7",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "DEFOHnY5CM89",
+              "text": "All content on the Website, including but not limited to text, images, logos, and software, is the property of Folex or its licensors and is protected by copyright, trademark, and other intellectual property laws. You may not reproduce, distribute, or modify any content without prior written consent from Folex.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "wJiN5ScSOGFh",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "UPwl7EYMpEat",
+              "text": "Purchases and Payments",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "yIwne1JZ78Ly",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "WvUjyeBwcp1e",
+              "text": "All purchases made on the Website are subject to our pricing and payment terms. You agree to provide accurate payment information and authorize us to charge your payment method for the agreed-upon amounts. Refunds, if applicable, will be processed according to our Refund Policy.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "moh6R772LwwR",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "98z5XACrh7ws",
+              "text": "Disclaimer of Warranties",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "asKIH4GFGTxE",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "FWz25Bm82D0F",
+              "text": "The Website and its content are provided “as is” without warranties of any kind, either express or implied. We do not guarantee that the Website will be error-free, secure, or available at all times.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "zpylwIQ1s6bO",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "qPMe0S2GP5ti",
+              "text": "Limitation of Liability",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "tUX9QB4svEIC",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "3jS8bHZvAetg",
+              "text": "To the fullest extent permitted by law, Folex shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the Website or inability to access it. Our total liability for any claims related to the Website shall not exceed the amount paid by you, if any, to Folex.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "ZTHw1tePzCns",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "G61Er4CcrQXJ",
+              "text": "Termination",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "4otH1Rnym90J",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "P37PHdu0zWBJ",
+              "text": "We reserve the right to suspend or terminate your access to the Website at our sole discretion, without notice, if we believe you have violated these Terms or any applicable law.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "qlG9Bp40qHfB",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "xo2Y2444FiOX",
+              "text": "Third-Party Links",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "oPlLLEUw4n2D",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ZYGn5OZrCR8k",
+              "text": "Our Website may contain links to third-party websites. We are not responsible for the content or practices of these websites. Your use of third-party sites is at your own risk.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "Lonr29yM0XGf",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "09YNjGNGLESM",
+              "text": "Governing Law",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "jNHhEWoJSHwf",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "H109TGU0Uwzv",
+              "text": "These Terms are governed by and construed in accordance with the laws of the State of Imaginary, USA, without regard to its conflict of law principles. Any disputes arising under these Terms shall be resolved in the courts located in Imaginary City, USA.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "6AYE6g81eow0",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "1nhk2TcwV637",
+              "text": "Changes to Terms",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "FKokirhtR1NQ",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "kD4WozVFjx49",
+              "text": "We reserve the right to update or modify these Terms at any time without prior notice. Any changes will be effective immediately upon posting on this page. Your continued use of the Website constitutes acceptance of the revised Terms.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "7ulXB1VrAPBX",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "8WikYJYkaEMT",
+              "text": "Contact Us",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "j4UdsFHVlY9O",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "tMnCclrZbNlm",
+              "text": "If you have any questions or concerns about these Terms, please contact us at:",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "RSNPC9krSO9Q",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "nhihqqQ3bdQQ",
+              "text": "Folex",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "lY38EAYzCPXJ",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Oy3zoCRVovYN",
+              "text": "Email: ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "qE1gHxlx02HQ",
+              "text": "support@folex.com",
+              "_type": "span",
+              "marks": [
+                "zdgfS8BpKhZ2"
+              ]
+            },
+            {
+              "_key": "Z6R9FvQmdZro",
+              "text": "\nAddress: 123 Folex Lane, Imaginary City, IC 12345, USA",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "zdgfS8BpKhZ2",
+              "href": "mailto:support@folex.com",
+              "_type": "link"
+            }
+          ]
+        },
+        {
+          "_key": "fVDg9wrPQAmO",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "fkhy1yRf3yqF",
+              "text": "Thank you for using Folex!",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    }
+  }
+}

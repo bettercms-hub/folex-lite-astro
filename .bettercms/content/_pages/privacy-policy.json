@@ -1,0 +1,25 @@
+{
+  "id": "78fcd466-c580-4ce9-853d-5085ad6a3272",
+  "slug": "privacy-policy",
+  "title": "Folex - Creative Agency & Personal Portfolio Business Theme",
+  "blocks": [
+    {
+      "id": "5g1XL0vYbhpXi4Bvqxnh5",
+      "type": "component",
+      "label": "Politique",
+      "props": {
+        "bind": "politique",
+        "componentId": "f259617d-cfb5-4dcc-b6b7-028be4e30bbd"
+      }
+    },
+    {
+      "id": "Ky_htsqnvrdX8265XFA4_",
+      "type": "component",
+      "label": "Fixed",
+      "props": {
+        "bind": "fixed",
+        "componentId": "a924aed8-9461-4d6e-b374-bad5b3c5187e"
+      }
+    }
+  ]
+}
